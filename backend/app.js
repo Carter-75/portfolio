@@ -111,7 +111,10 @@ const PROJECT_NAME = process.env.PROJECT_NAME || 'Portfolio Project';
 
 // --- Global Middlewares ---
 app.use(ensureDbConnection);
-app.use(cors());
+app.use(cors({
+  origin: ['https://carter-portfolio.fyi', 'https://www.carter-portfolio.fyi', 'https://carter-portfolio.vercel.app', 'http://localhost:4200'],
+  credentials: true
+}));
 app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
@@ -120,7 +123,7 @@ app.use(cookieParser());
 // --- Portfolio Iframe Security ---
 const prodUrl = process.env.PROD_FRONTEND_URL;
 
-const frameAncestors = ["'self'", "https://carter-portfolio.fyi", "https://carter-portfolio.vercel.app", "https://*.vercel.app", `http://localhost:${process.env.PORT || 3000}`];
+const frameAncestors = ["'self'", "https://carter-portfolio.fyi", "https://www.carter-portfolio.fyi", "https://carter-portfolio.vercel.app", `http://localhost:${process.env.PORT || 3000}`];
 if (prodUrl) {
   frameAncestors.push(prodUrl);
 }
@@ -140,10 +143,9 @@ app.use(helmet({
   },
 }));
 
-app.use((req, res, next) => {
-  res.setHeader('X-Frame-Options', 'ALLOWALL'); // For compatibility
-  next();
-});
+// X-Frame-Options ALLOWALL removed Nov 30, 2026 (security pass): the helmet
+// contentSecurityPolicy frame-ancestors directive above is the single,
+// restricted framing policy for API responses.
 
 app.get('/', (req, res) => {
   res.send(`API for ${PROJECT_NAME} is running at /api`);
