@@ -7,6 +7,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 import { environment } from '../../../environments/environment';
+import { ConnectBarService } from '../connect-panel/connect-bar.service';
 import gsap from 'gsap';
 
 @Component({
@@ -34,6 +35,7 @@ export class NavbarComponent implements AfterViewInit {
 
   private router = inject(Router);
   private http = inject(HttpClient);
+  private connectBar = inject(ConnectBarService);
   private previouslyFocused: HTMLElement | null = null;
 
   isMenuOpen = signal(false);
@@ -73,6 +75,14 @@ export class NavbarComponent implements AfterViewInit {
         })
       });
     }
+  }
+
+  // Connect now lives in the footer as an expanding icon bar (the
+  // slide-out is gone): close the mobile menu if open, then ask the
+  // bar to expand and scroll itself into view.
+  connectGo() {
+    this.closeMenu();
+    this.connectBar.requestOpen();
   }
 
   toggleMenu() {

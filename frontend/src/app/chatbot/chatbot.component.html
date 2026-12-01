@@ -1,5 +1,5 @@
 <!-- Floating Bubble -->
-<div *ngIf="!isOpen" class="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-[0_20px_50px_rgba(37,99,235,0.4)] cursor-pointer hover:scale-110 active:scale-95 transition-all z-[10000] border border-white/20 backdrop-blur-3xl animate-float will-change-transform"
+<div *ngIf="!isOpen" class="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-[0_20px_50px_rgba(37,99,235,0.4)] cursor-pointer hover:scale-110 active:scale-95 transition-all z-[95] border border-white/20 backdrop-blur-3xl animate-float will-change-transform"
      (click)="toggleChat()">
   <div class="relative w-full h-full flex items-center justify-center">
     <!-- Static, elegant icon -->
@@ -12,7 +12,7 @@
 
 <!-- Chat Window -->
 <div *ngIf="isOpen" 
-     class="fixed bottom-20 right-4 sm:bottom-28 sm:right-8 w-[calc(100vw-2rem)] sm:w-[420px] h-[min(600px,calc(100dvh-6rem))] bg-slate-950 border border-blue-900/40 rounded-[2rem] sm:rounded-[2.5rem] flex flex-col shadow-[0_50px_100px_-20px_rgba(2,6,23,0.7)] z-[9999] overflow-hidden will-change-transform animate-scaleIn
+     class="fixed bottom-20 right-4 sm:bottom-28 sm:right-8 w-[calc(100vw-2rem)] sm:w-[420px] h-[min(600px,calc(100dvh-6rem))] bg-slate-950 border border-blue-900/40 rounded-[2rem] sm:rounded-[2.5rem] flex flex-col shadow-[0_50px_100px_-20px_rgba(2,6,23,0.7)] z-[95] overflow-hidden will-change-transform animate-scaleIn
             max-sm:bottom-0 max-sm:right-0 max-sm:left-0 max-sm:w-full max-sm:h-full max-sm:rounded-none max-sm:border-t max-sm:border-blue-500/20">
   <!-- Header -->
   <div class="p-6 border-b border-white/5 flex items-center justify-between bg-blue-950/20">

@@ -1,100 +1,287 @@
-import { ChangeDetectionStrategy, Component, HostListener, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { AfterViewInit, Component, ElementRef, HostListener, OnDestroy, ViewChild, effect, inject, signal } from '@angular/core';
+import { ConnectBarService } from './connect-bar.service';
 
 interface ConnectLink {
   label: string;
   url: string;
+  icon: string;
 }
 
+// Connect bar, redesigned Nov 30, 2026 to Carter's spec (replaces the
+// right slide-out panel): the footer Connect pill expands horizontally
+// in place into a glass strip of icon-only buttons for the same 11
+// links. The strip scrolls sideways when the icons overflow (touch
+// swipe, mouse hold-and-drag, or the arrow buttons inside the bar).
+// Arrows follow scroll position: only > at the start, only < at the
+// end, both in the middle, and none at all when every icon fits,
+// which is the normal case on a wide desktop window.
 @Component({
   selector: 'app-connect-panel',
   standalone: true,
-  changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [CommonModule],
   template: `
-    <button type="button" (click)="toggle()" aria-haspopup="dialog" [attr.aria-expanded]="open()"
-       class="h-10 px-4 rounded-lg bg-slate-900 border border-white/5 inline-flex items-center gap-2.5 hover:bg-blue-700 transition-all text-slate-300 hover:text-white"
-       aria-label="Open the Connect panel with every platform link">
-      <svg class="w-[18px] h-[18px]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <circle cx="6" cy="12" r="2.5" />
-        <circle cx="17" cy="6" r="2.5" />
-        <circle cx="17" cy="18" r="2.5" />
-        <path stroke-linecap="round" d="M8.2 10.8 14.8 7.2M8.2 13.2l6.6 3.6" />
-      </svg>
-      <span class="text-sm font-bold tracking-wide">Connect</span>
-    </button>
+    <div class="cbar" [class.expanded]="expanded()" #barRoot>
+      <button type="button" class="cbar-pill press-spring" (click)="toggle()" [attr.aria-expanded]="expanded()" aria-label="Connect with Carter Moyer">
+        <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+        <span class="cbar-pill-text">Connect</span>
+        <i class="fa-solid cbar-pill-chev" [class.fa-chevron-up]="expanded()" [class.fa-chevron-down]="!expanded()" aria-hidden="true"></i>
+      </button>
 
-    <!-- Backdrop -->
-    <div (click)="close()" aria-hidden="true"
-         class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[110] transition-opacity duration-300"
-         [class.opacity-0]="!open()" [class.opacity-100]="open()"
-         [class.pointer-events-none]="!open()" [class.invisible]="!open()"></div>
+      <button type="button" class="cbar-arrow" [class.cbar-arrow-on]="expanded() && canLeft()" (click)="scrollByAmount(-1)" aria-label="Scroll connect links back" tabindex="{{ expanded() && canLeft() ? 0 : -1 }}">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
 
-    <!-- Slide-out panel -->
-    <aside role="dialog" aria-modal="true" aria-label="Connect: every platform link"
-           class="fixed inset-y-0 right-0 w-[22rem] max-w-[90vw] bg-slate-950 border-l border-white/10 shadow-2xl z-[120] flex flex-col transition-transform [transition-duration:320ms] [transition-timing-function:var(--ease-spring-soft)]"
-           [class.translate-x-0]="open()" [class.translate-x-full]="!open()"
-           [class.invisible]="!open()">
-      <div class="flex items-start justify-between p-6 border-b border-white/5">
-        <div>
-          <h2 class="text-xl font-black tracking-tight text-white">Connect</h2>
-          <p class="text-slate-500 text-sm font-medium mt-1">One place for every platform.</p>
-        </div>
-        <button type="button" (click)="close()" aria-label="Close the Connect panel"
-           class="w-9 h-9 rounded-lg bg-slate-900 border border-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-blue-700 transition-all">
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
+      <div class="cbar-scroll" #scrollEl (scroll)="updateArrows()" role="group" aria-label="Carter Moyer platforms" [attr.inert]="expanded() ? null : ''">
+        @for (link of links; track link.url) {
+          <a [href]="link.url" target="_blank" rel="noopener noreferrer" draggable="false" class="cbar-icon" [attr.aria-label]="link.label" [title]="link.label" (click)="onLinkClick()">
+            <i [class]="link.icon" aria-hidden="true"></i>
+          </a>
+        }
       </div>
 
-      <nav class="flex-1 overflow-y-auto p-4" aria-label="Platform links">
-        <ul class="flex flex-col gap-1.5">
-          <li *ngFor="let link of links; let i = index">
-            <a [href]="link.url" target="_blank" rel="noopener noreferrer" (click)="close()"
-               class="flex items-center justify-between gap-4 px-4 py-3.5 rounded-xl border border-white/5 bg-slate-900/60 hover:bg-blue-950 hover:border-blue-600/40 transition-all group">
-              <span class="text-sm tracking-wide" [class.font-black]="i === 0" [class.text-white]="i === 0" [class.font-semibold]="i !== 0" [class.text-slate-300]="i !== 0">{{ link.label }}</span>
-              <svg class="w-4 h-4 shrink-0 text-slate-500 group-hover:text-blue-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
-              </svg>
-            </a>
-          </li>
-        </ul>
-      </nav>
-
-      <p class="p-6 pt-2 text-slate-600 text-xs font-medium leading-relaxed">
-        The fastest way to reach me is still the contact page or hello@phoenixwebsites.ai.
-      </p>
-    </aside>
-  `
+      <button type="button" class="cbar-arrow" [class.cbar-arrow-on]="expanded() && canRight()" (click)="scrollByAmount(1)" aria-label="Scroll connect links forward" tabindex="{{ expanded() && canRight() ? 0 : -1 }}">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  `,
+  styles: [`
+    .cbar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      max-width: calc(100vw - 2rem);
+      padding: 0.4rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(5, 5, 8, 0.55);
+      backdrop-filter: blur(18px);
+      text-align: left;
+      transition: border-color 0.3s;
+    }
+    .cbar.expanded {
+      border-color: rgba(79, 131, 184, 0.55);
+    }
+    .cbar-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex: none;
+      border: none;
+      background: none;
+      cursor: pointer;
+      padding: 0.55rem 0.9rem;
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 10px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.35em;
+      transition: color 0.25s;
+    }
+    .cbar-pill:hover { color: #7fb0dd; }
+    .cbar-pill-chev { font-size: 0.6rem; letter-spacing: 0; }
+    .cbar-scroll {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      max-width: 0;
+      opacity: 0;
+      transition: max-width var(--dur-slow, 0.55s) var(--ease-spring-soft, ease), opacity 0.3s;
+      cursor: grab;
+      touch-action: pan-x pan-y;
+    }
+    .cbar-scroll::-webkit-scrollbar { display: none; }
+    .cbar-scroll.dragging { cursor: grabbing; scroll-behavior: auto; }
+    .cbar.expanded .cbar-scroll {
+      max-width: min(600px, calc(100vw - 13rem));
+      opacity: 1;
+    }
+    .cbar-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      flex: none;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.05rem;
+      text-decoration: none;
+      transition: border-color 0.25s, color 0.25s, box-shadow 0.25s;
+    }
+    .cbar-icon:hover {
+      border-color: rgba(79, 131, 184, 0.7);
+      color: #7fb0dd;
+      box-shadow: 0 0 18px rgba(79, 131, 184, 0.3);
+    }
+    .cbar-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2.75rem;
+      flex: none;
+      border: none;
+      background: none;
+      color: #7fb0dd;
+      font-size: 0.8rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s, visibility 0.25s;
+    }
+    .cbar-arrow-on {
+      opacity: 1;
+      visibility: visible;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cbar-scroll { transition: none; }
+    }
+  `]
 })
-export class ConnectPanelComponent {
-  readonly open = signal(false);
+export class ConnectPanelComponent implements AfterViewInit, OnDestroy {
+  private readonly barService = inject(ConnectBarService);
+
+  readonly expanded = signal(false);
+  readonly canLeft = signal(false);
+  readonly canRight = signal(false);
+
+  @ViewChild('scrollEl') private scrollEl?: ElementRef<HTMLElement>;
+  @ViewChild('barRoot') private barRoot?: ElementRef<HTMLElement>;
 
   readonly links: ConnectLink[] = [
-    { label: 'Free website audit', url: 'https://phoenixwebsites.ai' },
-    { label: 'YouTube',            url: 'https://www.youtube.com/@phoenixwebsites' },
-    { label: 'TikTok',             url: 'https://www.tiktok.com/@phoenixwebsites.ai' },
-    { label: 'Facebook',           url: 'https://www.facebook.com/61595196375218' },
-    { label: 'X',                  url: 'https://x.com/CarterM75' },
-    { label: 'LinkedIn',           url: 'https://www.linkedin.com/in/carter-moyer-66993b24a' },
-    { label: 'Patreon',            url: 'https://www.patreon.com/c/PhoenixWebsites' },
-    { label: 'Fiverr',             url: 'https://www.fiverr.com/ph75nix' },
-    { label: 'Gumroad',            url: 'https://ph75nix.gumroad.com' },
-    { label: 'Product Hunt',       url: 'https://www.producthunt.com/@ph75nix' },
-    { label: 'GitHub',             url: 'https://github.com/Carter-75' }
+    { label: 'Free website audit', url: 'https://phoenixwebsites.ai', icon: 'fa-solid fa-fire' },
+    { label: 'YouTube', url: 'https://www.youtube.com/@phoenixwebsites', icon: 'fa-brands fa-youtube' },
+    { label: 'TikTok', url: 'https://www.tiktok.com/@phoenixwebsites.ai', icon: 'fa-brands fa-tiktok' },
+    { label: 'Facebook', url: 'https://www.facebook.com/61595196375218', icon: 'fa-brands fa-facebook-f' },
+    { label: 'X', url: 'https://x.com/CarterM75', icon: 'fa-brands fa-x-twitter' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/carter-moyer-66993b24a', icon: 'fa-brands fa-linkedin-in' },
+    { label: 'Patreon', url: 'https://www.patreon.com/c/PhoenixWebsites', icon: 'fa-brands fa-patreon' },
+    { label: 'Fiverr', url: 'https://www.fiverr.com/ph75nix', icon: 'fa-solid fa-briefcase' },
+    { label: 'Gumroad', url: 'https://ph75nix.gumroad.com', icon: 'fa-solid fa-store' },
+    { label: 'Product Hunt', url: 'https://www.producthunt.com/@ph75nix', icon: 'fa-brands fa-product-hunt' },
+    { label: 'GitHub', url: 'https://github.com/Carter-75', icon: 'fa-brands fa-github' }
   ];
 
-  toggle(): void {
-    this.open.update(v => !v);
+  private resizeObserver?: ResizeObserver;
+  private dragStartX = 0;
+  private dragStartScroll = 0;
+  private dragging = false;
+  private dragMoved = false;
+  private detachDrag: (() => void) | null = null;
+
+  constructor() {
+    // Navbar Connect button: expand the bar and bring it into view.
+    effect(() => {
+      const n = this.barService.openRequests();
+      if (n > 0) {
+        this.expanded.set(true);
+        window.setTimeout(() => {
+          this.barRoot?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          this.updateArrows();
+        }, 60);
+      }
+    });
   }
 
-  close(): void {
-    this.open.set(false);
+  ngAfterViewInit(): void {
+    const el = this.scrollEl?.nativeElement;
+    if (!el) return;
+
+    if (typeof ResizeObserver !== 'undefined') {
+      this.resizeObserver = new ResizeObserver(() => this.updateArrows());
+      this.resizeObserver.observe(el);
+    }
+
+    // Mouse hold-and-drag scrolling (Carter's addition, Nov 30, 2026).
+    // Touch devices keep their native swipe; this is pointer-type mouse
+    // and pen only. A drag past a few pixels swallows the click that
+    // would otherwise fire the icon under the pointer on release.
+    const onDown = (e: PointerEvent) => {
+      if (e.pointerType === 'touch' || !this.expanded()) return;
+      e.preventDefault();
+      this.dragging = true;
+      this.dragMoved = false;
+      this.dragStartX = e.clientX;
+      this.dragStartScroll = el.scrollLeft;
+      el.classList.add('dragging');
+      el.setPointerCapture(e.pointerId);
+    };
+    const onMove = (e: PointerEvent) => {
+      if (!this.dragging) return;
+      const dx = e.clientX - this.dragStartX;
+      if (Math.abs(dx) > 5) this.dragMoved = true;
+      el.scrollLeft = this.dragStartScroll - dx;
+    };
+    const onUp = () => {
+      this.dragging = false;
+      el.classList.remove('dragging');
+    };
+    const onClickCapture = (e: MouseEvent) => {
+      if (this.dragMoved) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.dragMoved = false;
+      }
+    };
+    el.addEventListener('pointerdown', onDown);
+    el.addEventListener('pointermove', onMove);
+    el.addEventListener('pointerup', onUp);
+    el.addEventListener('pointercancel', onUp);
+    el.addEventListener('click', onClickCapture, true);
+    this.detachDrag = () => {
+      el.removeEventListener('pointerdown', onDown);
+      el.removeEventListener('pointermove', onMove);
+      el.removeEventListener('pointerup', onUp);
+      el.removeEventListener('pointercancel', onUp);
+      el.removeEventListener('click', onClickCapture, true);
+    };
+  }
+
+  ngOnDestroy(): void {
+    this.resizeObserver?.disconnect();
+    this.detachDrag?.();
+  }
+
+  toggle(): void {
+    this.expanded.update(v => !v);
+    window.setTimeout(() => this.updateArrows(), 580);
+  }
+
+  onLinkClick(): void {
+    this.expanded.set(false);
+  }
+
+  scrollByAmount(dir: 1 | -1): void {
+    const el = this.scrollEl?.nativeElement;
+    if (!el) return;
+    el.scrollBy({ left: dir * 200, behavior: 'smooth' });
+  }
+
+  updateArrows(): void {
+    const el = this.scrollEl?.nativeElement;
+    if (!el || !this.expanded()) {
+      this.canLeft.set(false);
+      this.canRight.set(false);
+      return;
+    }
+    const max = el.scrollWidth - el.clientWidth;
+    this.canLeft.set(el.scrollLeft > 4);
+    this.canRight.set(max > 4 && el.scrollLeft < max - 4);
+  }
+
+  @HostListener('window:resize')
+  onResize(): void {
+    this.updateArrows();
   }
 
   @HostListener('document:keydown.escape')
   onEscape(): void {
-    if (this.open()) this.close();
+    this.expanded.set(false);
   }
 }
