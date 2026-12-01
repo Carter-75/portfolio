@@ -48,7 +48,7 @@ interface ConnectLink {
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      max-width: calc(100vw - 2rem);
+      max-width: 100%;
       padding: 0.4rem;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.15);
@@ -83,6 +83,8 @@ interface ConnectLink {
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      flex: 1 1 auto;
+      min-width: 0;
       overflow-x: auto;
       overflow-y: hidden;
       scrollbar-width: none;
