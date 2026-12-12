@@ -54,11 +54,6 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
   - Optimize LLM task completion speed and consistency through rigorous testing and structured evaluation workflows.
   - Demonstrate high-level reliability in assessing advanced technical outputs for logic, efficiency, and syntax correctness.
 
-- **Dairy Clerk** | Festival Foods, Fond du Lac, WI | Jun 2022 – Mar 2026
-  - Manage fast-paced daily operations, prioritizing workload efficiency and precise inventory control.
-  - Train and onboard new employees on departmental procedures and customer service standards.
-  - Resolve complex customer inquiries and operational issues, ensuring consistently positive interactions.
-
 ### Notable Projects
 1. **Dream Chat:** Public, no-login AI chat website (dream-chat-tawny.vercel.app) that interprets dreams and answers questions on lucid dreaming, sleep paralysis, the Gateway Process, and Mall World, grounded in a labeled knowledge base that keeps documented research, firsthand accounts, and traditions separate. MEAN stack (Angular 21 + Express) on Vercel, installable as a PWA.
 2. **Fabric Mod Client Detector:** Personal web app (ai-mod-client-finder.vercel.app) that classifies Minecraft Fabric mod .jar files as CLIENT, SERVER, BOTH, or UNKNOWN using Modrinth side data first, with an optional OpenAI fallback. Next.js 14 + TypeScript.
