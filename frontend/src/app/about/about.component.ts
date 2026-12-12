@@ -19,12 +19,12 @@ export class AboutComponent implements OnInit {
 
   ngOnInit() {
     this.seo.updateMeta(
-      'About Carter Moyer — Full-Stack Engineer & AI Developer',
+      'About Carter Moyer, Founder of Phoenix Websites AI',
       'Computer Science undergraduate at UW-La Crosse graduating December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/about');
     
-    this.meta.updateTag({ property: 'og:title', content: 'About Carter Moyer' });
+    this.meta.updateTag({ property: 'og:title', content: 'About Carter Moyer, Founder of Phoenix Websites AI' });
     this.meta.updateTag({ property: 'og:description', content: 'Background, skills, experience, and credentials of Carter Moyer — full-stack engineer and AI developer.' });
     this.meta.updateTag({ property: 'og:image', content: 'https://www.carter-portfolio.fyi/images/og-image.jpg' });
     this.meta.updateTag({ property: 'og:image:width', content: '1200' });
