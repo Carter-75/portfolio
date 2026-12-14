@@ -20,7 +20,7 @@ export class AboutComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'About Carter Moyer, Founder of Phoenix Websites AI',
-      'Computer Science undergraduate at UW-La Crosse graduating December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
+      'Computer Science graduate of UW-La Crosse (B.S., December 2026). Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/about');
     
@@ -35,7 +35,7 @@ export class AboutComponent implements OnInit {
 
   readonly philosophy = "I believe exceptional software is created at the intersection of technical excellence and human-centered design. My approach combines rigorous engineering practices with deep empathy for user needs, resulting in solutions that are not only functionally robust but genuinely valuable to those who use them.";
 
-  readonly bio = `Full-stack engineer and Computer Science undergraduate at the University of Wisconsin-La Crosse (Graduating December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with certified expertise in data entry and Microsoft Office (Excel, Word, PowerPoint).
+  readonly bio = `Full-stack engineer with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with certified expertise in data entry and Microsoft Office (Excel, Word, PowerPoint).
 
   I pioneer a modern AI-assisted engineering methodology: leveraging state-of-the-art prompt engineering techniques (such as few-shot prompting, chain-of-thought, and prompt chaining) to rapidly architect solutions with AI as an assistant, while personally auditing, refactoring, and editing every line of generated code to maintain production-grade reliability and architectural rigor.`;
 
@@ -86,7 +86,7 @@ export class AboutComponent implements OnInit {
   ];
 
   readonly education = [
-    { degree: 'Bachelor of Science in Computer Science', school: 'University of Wisconsin-La Crosse', period: 'Sep 2023 – Dec 2026 (Graduating Dec 2026)' }
+    { degree: 'Bachelor of Science in Computer Science', school: 'University of Wisconsin-La Crosse', period: 'Sep 2023 – Dec 2026' }
   ];
 
   readonly references = [

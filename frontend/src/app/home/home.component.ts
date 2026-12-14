@@ -79,7 +79,7 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'Carter Moyer, Founder of Phoenix Websites AI',
-      'Carter Moyer: Full-stack engineer & AI developer graduating Dec 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
+      'Carter Moyer: Full-stack engineer & AI developer, B.S. Computer Science, UW-La Crosse, December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/home');
     
