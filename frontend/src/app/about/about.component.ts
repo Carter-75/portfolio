@@ -20,7 +20,7 @@ export class AboutComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'About Carter Moyer, Founder of Phoenix Websites AI',
-      'Computer Science graduate of UW-La Crosse (B.S., December 2026). Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
+      'Computer Science graduate of UW-La Crosse (B.S., December 2026). Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/about');
     
@@ -37,21 +37,21 @@ export class AboutComponent implements OnInit {
 
   readonly bio = `Full-stack engineer with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with certified expertise in data entry and Microsoft Office (Excel, Word, PowerPoint).
 
-  I pioneer a modern AI-assisted engineering methodology: leveraging state-of-the-art prompt engineering techniques (such as few-shot prompting, chain-of-thought, and prompt chaining) to rapidly architect solutions with AI as an assistant, while personally auditing, refactoring, and editing every line of generated code to maintain production-grade reliability and architectural rigor.`;
+  I work in Spec-Driven Agentic Development (SDAD), a method I have practiced for 3 years: I write detailed specifications with acceptance criteria, balancing the SQRT variables of scope, quality, resources, and time, then direct AI coding agents to generate the code. My role is manager and verifier: I review, verify, test, and explain everything before it ships, so the software stays production-grade and I can account for every line in it.`;
 
   readonly strategies = [
-    { title: 'Requirements Analysis', desc: 'Thoroughly understanding project requirements and business goals to create a comprehensive development strategy.' },
-    { title: 'Architecture & Design', desc: 'Designing scalable system architecture and intuitive user interfaces, focusing on performance and UX.' },
-    { title: 'Clean Development', desc: 'Writing maintainable, secure code using modern best practices and industry-leading frameworks.' },
-    { title: 'Testing & Reliability', desc: 'Conducting comprehensive testing and managing deployments to ensure robust, production-ready applications.' }
+    { title: 'Specification First', desc: 'Every project starts as a written spec: features and acceptance criteria defined in vivid detail, with the SQRT variables (scope, quality, resources, and time) pinned down before any code exists.' },
+    { title: 'Directed AI Build', desc: 'I direct AI coding agents to generate the implementation against the spec, one verified step at a time, keeping the architecture high cohesion and loose coupling.' },
+    { title: 'Review & Verification', desc: 'I review and verify everything the agents produce: reading the code, checking it against the spec and its acceptance criteria, and rejecting anything that does not hold up.' },
+    { title: 'Testing & Delivery', desc: 'I test the working software, explain how it behaves, and manage deployment, so what ships is production-ready and I can stand behind every part of it.' }
   ];
 
   readonly strengths = [
     { category: 'Core Languages & Stack', skills: ['JavaScript', 'TypeScript', 'Java', 'Python', 'C', 'SQL', 'MongoDB', 'PowerShell', 'Full-Stack Dev'] },
     { category: 'Data & Productivity', skills: ['Data Entry', 'Microsoft Excel', 'Microsoft Word', 'Microsoft PowerPoint', 'Data Verification', 'Spreadsheet Modeling'] },
-    { category: 'AI Prompting Techniques', skills: ['Few-Shot Prompting', 'Chain-of-Thought (CoT)', 'Role & Persona Framing', 'Prompt Chaining', 'Structured JSON Outputs', 'Iterative Refinement', 'Context Grounding'] },
+    { category: 'Spec-Driven Agentic Development', skills: ['Specification Writing', 'Acceptance Criteria', 'SQRT Planning (Scope, Quality, Resources, Time)', 'AI Agent Direction', 'Code Review & Verification', 'Testing & Debugging', 'Context Grounding'] },
     { category: 'Frameworks & Web', skills: ['Angular', 'React', 'Next.js', 'Node.js', 'Express', 'Tailwind', 'RESTful APIs'] },
-    { category: 'Tools & Workflows', skills: ['Spec-Driven Agentic Development', 'Specification & Acceptance Criteria', 'Software Design Principles (High Cohesion, Loose Coupling)', 'Git/GitHub', 'CI/CD', 'Vercel', 'Netlify', 'AI-Assisted Workflows', 'Code Auditing'] }
+    { category: 'Tools & Workflows', skills: ['Software Design Principles (High Cohesion, Loose Coupling)', 'Git/GitHub', 'CI/CD', 'Vercel', 'Netlify', 'AI Coding Agents', 'Code Auditing'] }
   ];
 
   readonly experiences = [
@@ -61,8 +61,8 @@ export class AboutComponent implements OnInit {
       period: 'Feb 2025 – Present',
       bullets: [
         'Architected and deployed scalable web applications utilizing React, Next.js, Node.js, and TypeScript.',
-        'Engineered a dynamic personal portfolio website (carter-portfolio.fyi) integrating complex project showcases and contact routing.',
-        'Implemented modern development workflows to accelerate feature delivery and debugging cycles.',
+        'Built and deployed a dynamic personal portfolio website (carter-portfolio.fyi) integrating complex project showcases and contact routing.',
+        'Direct AI coding agents through written specs on every build, reviewing, verifying, and testing the output before release.',
         'Managed CI/CD pipelines and deployed full-stack environments across Vercel, Netlify, and custom cloud hosting platforms.'
       ]
     },

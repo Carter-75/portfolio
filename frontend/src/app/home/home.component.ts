@@ -65,7 +65,7 @@ export class HomeComponent implements OnInit {
 
   readonly stats = [
     { value: '10+',   label: 'Live Projects',  gradient: false },
-    { value: '3+',   label: 'Years Building',  gradient: false },
+    { value: '3',   label: 'Years of AI-Workflow Experience',  gradient: false },
     { value: 'Elite', label: 'Architecture',    gradient: true  },
     { value: '<24h', label: 'Response Time',   gradient: false },
   ];
@@ -79,12 +79,12 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'Carter Moyer, Founder of Phoenix Websites AI',
-      'Carter Moyer: Full-stack engineer & AI developer, B.S. Computer Science, UW-La Crosse, December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and AI prompt engineering.'
+      'Carter Moyer: Full-stack engineer & AI developer, B.S. Computer Science, UW-La Crosse, December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/home');
     
     this.meta.updateTag({ property: 'og:title', content: 'Carter Moyer, Founder of Phoenix Websites AI' });
-    this.meta.updateTag({ property: 'og:description', content: 'Full-stack web applications and AI-assisted engineering. JavaScript · TypeScript · Java · Python · C · SQL · MongoDB · PowerShell.' });
+    this.meta.updateTag({ property: 'og:description', content: 'Full-stack web applications built with spec-driven agentic development. JavaScript · TypeScript · Java · Python · C · SQL · MongoDB · PowerShell.' });
     this.meta.updateTag({ property: 'og:type', content: 'website' });
     this.meta.updateTag({ property: 'og:image', content: 'https://www.carter-portfolio.fyi/images/og-image.jpg' });
     this.meta.updateTag({ property: 'og:image:width', content: '1200' });
@@ -136,7 +136,7 @@ export class HomeComponent implements OnInit {
         'https://www.producthunt.com/@ph75nix',
         'https://github.com/Carter-75'
       ],
-      'knowsAbout': ['JavaScript', 'TypeScript', 'Java', 'Python', 'C', 'SQL', 'MongoDB', 'PowerShell', 'Full-Stack Development', 'AI Prompt Engineering', 'System Architecture']
+      'knowsAbout': ['JavaScript', 'TypeScript', 'Java', 'Python', 'C', 'SQL', 'MongoDB', 'PowerShell', 'Full-Stack Development', 'Spec-Driven Agentic Development', 'System Architecture']
     });
     this.doc.head.appendChild(script);
     this.destroyRef.onDestroy(() => script.remove());

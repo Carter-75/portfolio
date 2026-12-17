@@ -1,12 +1,12 @@
 # Professional Identity: Carter Moyer
 
 ## Identity Summary
-Carter Moyer is an elite Full-Stack Software Engineer and AI Practitioner pursuing his Bachelor of Science in Computer Science at the University of Wisconsin-La Crosse, graduating in December 2026 (Sep 2023 – Dec 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and AI-assisted engineering workflows where precision prompt engineering is coupled with meticulous code auditing and refinement.
+Carter Moyer is an elite Full-Stack Software Engineer and AI Practitioner pursuing his Bachelor of Science in Computer Science at the University of Wisconsin-La Crosse, graduating in December 2026 (Sep 2023 – Dec 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and Spec-Driven Agentic Development (SDAD): he writes detailed specifications, directs AI coding agents to generate the code, and reviews, verifies, and tests everything before it ships.
 
 ---
 
 ## Core Bio & Philosophy
-Carter believes exceptional software is created at the intersection of technical excellence, human-centered design, and modern development workflows. Specialized in full-stack development across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, Carter treats AI as a powerful force-multiplier: using structured, advanced prompt engineering to accelerate solution design while personally reviewing, auditing, and editing every line of code to maintain rock-solid reliability and architectural integrity.
+Carter believes exceptional software is created at the intersection of technical excellence, human-centered design, and modern development workflows. Specialized in full-stack development across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, Carter works as a manager and verifier of AI coding agents, a workflow he has practiced for 3 years: he specifies each project in vivid written detail, balancing the SQRT variables (scope, quality, resources, and time), directs the agents to generate the code, and then reviews, verifies, tests, and explains it, maintaining rock-solid reliability and architectural integrity.
 
 His commitment to helping others was shaped by childhood volunteering at the Fond du Lac Food Pantry, a value he brings to every technical project.
 
@@ -19,22 +19,19 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
 - **Frameworks & Libraries:** React, Next.js, Node.js, Express, Angular (v21+), RESTful APIs, Tailwind CSS.
 - **Data Entry & Office Productivity:** High-Accuracy Data Entry, Microsoft Excel (Advanced Modeling, Formulations), Microsoft Word (Technical Documentation), Microsoft PowerPoint (Executive Decks), Dataset Cleaning & Verification, MOS Certified.
 - **Live Data Platform:** [Phoenix Data Intelligence Portal](https://phoenixwebsites.ai/data) — Specialized data intelligence, structured datasets, and automated entry workflows.
-- **AI Prompting Techniques & Workflows:**
-  - *AI-Assisted Workflow Philosophy:* Leveraging AI as an intelligent assistant via structured prompting while meticulously reviewing, testing, and editing all generated code.
-  - *Few-Shot Prompting:* Guiding consistent output formatting and complex logic using curated input-output demonstrations.
-  - *Chain-of-Thought (CoT):* Forcing intermediate reasoning steps before generating algorithmic code.
-  - *Role & Persona Framing:* Establishing strict expert personas (e.g., Principal System Architect, Security Reviewer).
-  - *Prompt Chaining:* Breaking multi-faceted architectural challenges into chained, verified prompts.
-  - *Structured Output Enforcement:* Directing responses into strict JSON schemas, Zod definitions, or TypeScript types.
-  - *Context Anchoring & Retrieval Grounding:* Grounding prompts in specific repository rules, boundaries, and API schemas.
-  - *Iterative Refinement & Self-Correction:* Running human-in-the-loop audit cycles to refine, debug, and optimize generated modules.
+- **Spec-Driven Agentic Development (SDAD):**
+  - *The Method:* Carter's development method, practiced for 3 years. Every project starts as a written specification with acceptance criteria; AI coding agents generate the implementation; Carter reviews, verifies, tests, and explains the result before it ships.
+  - *SQRT Planning:* Each spec pins down the four variables: scope, quality, resources, and time.
+  - *Agent Direction:* Directing AI coding agents (Claude Code, Grok, Cursor) to build against the spec, one verified step at a time. GitHub Copilot is not a meaningful part of this workflow.
+  - *Context Grounding:* Grounding agent work in specific repository rules, boundaries, and API schemas.
+  - *Review & Verification:* Running human-in-the-loop audit cycles to verify, debug, and optimize generated modules against the spec.
 - **Core CS Concepts:** Data Structures & Algorithms, Compilers, Automata Theory (FSA/NFA), Regex, OOP, Agile Development.
 - **Tools & Cloud:** Git/GitHub, CI/CD, Automated Testing, Vercel, Netlify.
 
 ### Engineering Strategies
 - **Requirements Analysis:** Thoroughly understanding project goals to create comprehensive development strategies.
 - **Architecture & Design:** Designing scalable system architectures with a focus on performance and UX.
-- **Clean Development:** Writing maintainable, secure code using industry-leading frameworks.
+- **Directed Development:** Directing AI coding agents to generate maintainable, secure code using industry-leading frameworks, then verifying the result against the spec.
 - **Testing & Reliability:** Comprehensive testing and deployment management for production-ready apps.
 
 ---
@@ -46,7 +43,7 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
 - **Full-Stack AI Developer** | Self-Directed (Remote) | Feb 2025 – Present
   - Architected and deployed scalable web applications utilizing React, Next.js, Node.js, and TypeScript.
   - Engineered a dynamic personal portfolio website (carter-portfolio.fyi) integrating complex project showcases and contact routing.
-  - Pioneered advanced AI-assisted programming workflows, utilizing structured, rule-based prompting systems to rapidly accelerate development and debugging cycles.
+  - Pioneered Spec-Driven Agentic Development workflows: writing detailed specifications and acceptance criteria, directing AI coding agents to generate implementations, and reviewing, verifying, and testing the output to accelerate development and debugging cycles.
   - Managed CI/CD pipelines and deployed full-stack environments across Vercel, Netlify, and custom cloud hosting platforms.
 
 - **AI Trainer** | Outlier (Remote) | Nov 2025 – Present
