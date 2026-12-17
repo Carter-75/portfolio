@@ -3,14 +3,16 @@ import { ConnectBarService } from './connect-bar.service';
 
 interface ConnectLink {
   label: string;
+  short: string;
   url: string;
   icon: string;
 }
 
 // Connect bar, redesigned Nov 30, 2026 to Carter's spec (replaces the
 // right slide-out panel): the footer Connect pill expands horizontally
-// in place into a glass strip of icon-only buttons for the same 11
-// links. The strip scrolls sideways when the icons overflow (touch
+// in place into a glass strip of icon buttons for the same 11 links.
+// Visible text labels were added under each icon in Dec 2026 (Work
+// Order 2, priority 5); the full label stays as the aria-label. The strip scrolls sideways when the icons overflow (touch
 // swipe, mouse hold-and-drag, or the arrow buttons inside the bar).
 // Arrows follow scroll position: only > at the start, only < at the
 // end, both in the middle, and none at all when every icon fits,
@@ -37,6 +39,7 @@ interface ConnectLink {
             @for (link of page; track link.url) {
               <a [href]="link.url" target="_blank" rel="noopener noreferrer" draggable="false" class="cbar-icon" [attr.aria-label]="link.label" [title]="link.label" (click)="onLinkClick()">
                 <i [class]="link.icon" aria-hidden="true"></i>
+                <span class="cbar-label" aria-hidden="true">{{ link.short }}</span>
               </a>
             }
           </div>
@@ -112,7 +115,7 @@ interface ConnectLink {
     .cbar-scroll::-webkit-scrollbar { display: none; }
     .cbar-scroll.dragging { cursor: grabbing; scroll-behavior: auto; scroll-snap-type: none; }
     .cbar.expanded .cbar-scroll {
-      max-width: 9.25rem;
+      max-width: 11.75rem;
       opacity: 1;
     }
     /* Pages of 3 icons (Carter, Dec 1, 2026): every page is evenly
@@ -127,18 +130,31 @@ interface ConnectLink {
     }
     .cbar-icon {
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      width: 2.75rem;
-      height: 2.75rem;
+      gap: 0.2rem;
+      width: 3.5rem;
+      height: 3.5rem;
       flex: none;
-      border-radius: 999px;
+      border-radius: 1rem;
       border: 1px solid rgba(255, 255, 255, 0.12);
       background: rgba(255, 255, 255, 0.04);
       color: rgba(255, 255, 255, 0.85);
       font-size: 1.05rem;
       text-decoration: none;
       transition: border-color 0.25s, color 0.25s, box-shadow 0.25s;
+    }
+    .cbar-label {
+      font-size: 8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.75);
+      max-width: 100%;
+      padding: 0 2px;
+      text-align: center;
     }
     .cbar-icon:hover {
       border-color: rgba(79, 131, 184, 0.7);
@@ -187,17 +203,17 @@ export class ConnectPanelComponent implements AfterViewInit, OnDestroy {
   @ViewChild('barRoot') private barRoot?: ElementRef<HTMLElement>;
 
   readonly links: ConnectLink[] = [
-    { label: 'Free website audit', url: 'https://phoenixwebsites.ai/audit', icon: 'fa-solid fa-fire' },
-    { label: 'YouTube', url: 'https://www.youtube.com/@phoenixwebsites', icon: 'fa-brands fa-youtube' },
-    { label: 'TikTok', url: 'https://www.tiktok.com/@phoenixwebsites.ai', icon: 'fa-brands fa-tiktok' },
-    { label: 'Facebook', url: 'https://www.facebook.com/61595196375218', icon: 'fa-brands fa-facebook-f' },
-    { label: 'X', url: 'https://x.com/CarterM75', icon: 'fa-brands fa-x-twitter' },
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/carter-moyer-66993b24a', icon: 'fa-brands fa-linkedin-in' },
-    { label: 'Patreon', url: 'https://www.patreon.com/c/PhoenixWebsites', icon: 'fa-brands fa-patreon' },
-    { label: 'Fiverr', url: 'https://www.fiverr.com/ph75nix', icon: 'fa-solid fa-briefcase' },
-    { label: 'Gumroad', url: 'https://ph75nix.gumroad.com', icon: 'fa-solid fa-store' },
-    { label: 'Product Hunt', url: 'https://www.producthunt.com/@ph75nix', icon: 'fa-brands fa-product-hunt' },
-    { label: 'GitHub', url: 'https://github.com/Carter-75', icon: 'fa-brands fa-github' }
+    { label: 'Free website audit', short: 'Audit', url: 'https://phoenixwebsites.ai/audit', icon: 'fa-solid fa-fire' },
+    { label: 'YouTube', short: 'YouTube', url: 'https://www.youtube.com/@phoenixwebsites', icon: 'fa-brands fa-youtube' },
+    { label: 'TikTok', short: 'TikTok', url: 'https://www.tiktok.com/@phoenixwebsites.ai', icon: 'fa-brands fa-tiktok' },
+    { label: 'Facebook', short: 'Facebook', url: 'https://www.facebook.com/61595196375218', icon: 'fa-brands fa-facebook-f' },
+    { label: 'X', short: 'X', url: 'https://x.com/CarterM75', icon: 'fa-brands fa-x-twitter' },
+    { label: 'LinkedIn', short: 'LinkedIn', url: 'https://www.linkedin.com/in/carter-moyer-66993b24a', icon: 'fa-brands fa-linkedin-in' },
+    { label: 'Patreon', short: 'Patreon', url: 'https://www.patreon.com/c/PhoenixWebsites', icon: 'fa-brands fa-patreon' },
+    { label: 'Fiverr', short: 'Fiverr', url: 'https://www.fiverr.com/ph75nix', icon: 'fa-solid fa-briefcase' },
+    { label: 'Gumroad', short: 'Gumroad', url: 'https://ph75nix.gumroad.com', icon: 'fa-solid fa-store' },
+    { label: 'Product Hunt', short: 'Hunt', url: 'https://www.producthunt.com/@ph75nix', icon: 'fa-brands fa-product-hunt' },
+    { label: 'GitHub', short: 'GitHub', url: 'https://github.com/Carter-75', icon: 'fa-brands fa-github' }
   ];
 
   // Icons are paged 3 at a time (11 links = pages of 3, 3, 3, 2).

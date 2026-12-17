@@ -33,6 +33,8 @@ export class ContactComponent implements OnInit {
 
   readonly formStatus  = signal<FormStatus>('idle');
   readonly serverError = signal('');
+  readonly validationErrors = signal<string[]>([]);
+  readonly invalidFields = signal<string[]>([]);
 
   ngOnInit() {
     this.meta.updateTag({ name: 'description', content: 'Get in touch with Carter Moyer for freelance web development, AI integration projects, or enterprise architectural engagements. Response within 24 hours.' });
@@ -46,20 +48,28 @@ export class ContactComponent implements OnInit {
   }
 
   onSubmit() {
-    const invalids = this.findInvalidFields();
-    if (invalids.length) {
-      this.shakeFields(invalids);
+    const problems = this.findProblems();
+    if (problems.length) {
+      this.invalidFields.set(problems.map(p => p.field));
+      this.validationErrors.set(problems.map(p => p.message));
+      this.shakeFields(problems.map(p => `[name="${p.field}"]`));
       return;
     }
+    this.invalidFields.set([]);
+    this.validationErrors.set([]);
     this.submit();
   }
 
-  private findInvalidFields(): string[] {
-    const out: string[] = [];
-    if (!this.formData.name.trim())    out.push('[name="name"]');
-    if (!this.isValidEmail())           out.push('[name="email"]');
-    if (!this.formData.subject.trim()) out.push('[name="subject"]');
-    if (!this.formData.message.trim()) out.push('[name="message"]');
+  // Plain-language validation: every problem names the field and
+  // what to do about it, and is shown in the form (Work Order 2,
+  // priority 5). Before this, an invalid submit only shook the
+  // fields and flashed red borders, with no text explanation.
+  private findProblems(): { field: string; message: string }[] {
+    const out: { field: string; message: string }[] = [];
+    if (!this.formData.name.trim())    out.push({ field: 'name',    message: 'Add your name so Carter knows who is writing.' });
+    if (!this.isValidEmail())           out.push({ field: 'email',   message: 'Enter a valid email address, for example you@company.com.' });
+    if (!this.formData.subject.trim()) out.push({ field: 'subject', message: 'Add a subject line that sums up what you need.' });
+    if (!this.formData.message.trim()) out.push({ field: 'message', message: 'Write a message with a few details about your project.' });
     return out;
   }
 
@@ -106,5 +116,7 @@ export class ContactComponent implements OnInit {
   resetForm() {
     this.formStatus.set('idle');
     this.serverError.set('');
+    this.validationErrors.set([]);
+    this.invalidFields.set([]);
   }
 }

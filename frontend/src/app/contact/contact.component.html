@@ -5,7 +5,7 @@
   <div class="mb-24 text-center" scrollReveal>
     <h1 class="text-5xl md:text-7xl font-black mb-6 gradient-text tracking-tighter">Get In Touch</h1>
     <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed">
-      Ready to build something great? Let's talk — I respond within 24 hours.
+      Ready to build something great? Let's talk. I respond within 24 hours.
     </p>
   </div>
 
@@ -118,7 +118,7 @@
                 <label for="name" class="block text-slate-500 fluid-tiny font-black uppercase tracking-[0.35em]">
                   Your Name <span class="text-blue-500" aria-hidden="true">*</span>
                 </label>
-                <input id="name" type="text" name="name" [(ngModel)]="formData.name"
+                <input id="name" type="text" name="name" [(ngModel)]="formData.name" [attr.aria-invalid]="invalidFields().includes('name') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
                        autocomplete="name"
                        placeholder="Jane Smith"
                        class="w-full bg-slate-950/80 border border-white/10 rounded-2xl px-5 py-4 text-white
@@ -130,7 +130,7 @@
                 <label for="email" class="block text-slate-500 fluid-tiny font-black uppercase tracking-[0.35em]">
                   Your Email <span class="text-blue-500" aria-hidden="true">*</span>
                 </label>
-                <input id="email" type="email" name="email" [(ngModel)]="formData.email"
+                <input id="email" type="email" name="email" [(ngModel)]="formData.email" [attr.aria-invalid]="invalidFields().includes('email') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
                        autocomplete="email"
                        placeholder="you@company.com"
                        class="w-full bg-slate-950/80 border border-white/10 rounded-2xl px-5 py-4 text-white
@@ -142,7 +142,7 @@
                 <label for="subject" class="block text-slate-500 fluid-tiny font-black uppercase tracking-[0.35em]">
                   Subject <span class="text-blue-500" aria-hidden="true">*</span>
                 </label>
-                <input id="subject" type="text" name="subject" [(ngModel)]="formData.subject"
+                <input id="subject" type="text" name="subject" [(ngModel)]="formData.subject" [attr.aria-invalid]="invalidFields().includes('subject') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
                        placeholder="New website, consulting inquiry…"
                        class="w-full bg-slate-950/80 border border-white/10 rounded-2xl px-5 py-4 text-white
                               focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 outline-none
@@ -153,14 +153,32 @@
                 <label for="message" class="block text-slate-500 fluid-tiny font-black uppercase tracking-[0.35em]">
                   Message <span class="text-blue-500" aria-hidden="true">*</span>
                 </label>
-                <textarea id="message" name="message" [(ngModel)]="formData.message"
+                <textarea id="message" name="message" [(ngModel)]="formData.message" [attr.aria-invalid]="invalidFields().includes('message') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
                           rows="5"
-                          placeholder="Tell me about your project — scope, timeline, budget…"
+                          placeholder="Tell me about your project: scope, timeline, budget…"
                           class="w-full bg-slate-950/80 border border-white/10 rounded-2xl px-5 py-4 text-white
                                  focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 outline-none
                                  transition-all duration-300 font-medium resize-none placeholder:text-slate-600">
                 </textarea>
               </div>
+
+              <!-- Validation problems: plain language, naming the field and the fix -->
+              @if (validationErrors().length) {
+                <div id="form-errors" class="flex items-start gap-3 px-4 py-3 rounded-xl bg-red-950/40 border border-red-500/20"
+                     role="alert">
+                  <svg class="w-5 h-5 text-red-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                  <div class="text-red-400 text-sm font-medium">
+                    <p class="font-bold mb-1">A few things need fixing before this can send:</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                      @for (msg of validationErrors(); track msg) {
+                        <li>{{ msg }}</li>
+                      }
+                    </ul>
+                  </div>
+                </div>
+              }
 
               <!-- Error message -->
               @if (formStatus() === 'error') {

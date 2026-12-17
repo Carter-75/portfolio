@@ -25,7 +25,7 @@ export class AboutComponent implements OnInit {
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/about');
     
     this.meta.updateTag({ property: 'og:title', content: 'About Carter Moyer, Founder of Phoenix Websites AI' });
-    this.meta.updateTag({ property: 'og:description', content: 'Background, skills, experience, and credentials of Carter Moyer — full-stack engineer and AI developer.' });
+    this.meta.updateTag({ property: 'og:description', content: 'Background, skills, experience, and credentials of Carter Moyer, full-stack engineer and AI developer.' });
     this.meta.updateTag({ property: 'og:image', content: 'https://www.carter-portfolio.fyi/images/og-image.jpg' });
     this.meta.updateTag({ property: 'og:image:width', content: '1200' });
     this.meta.updateTag({ property: 'og:image:height', content: '630' });

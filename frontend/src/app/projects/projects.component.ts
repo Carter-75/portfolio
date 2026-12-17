@@ -30,8 +30,8 @@ export class ProjectsComponent implements OnInit {
   private sanitizer = inject(DomSanitizer);
 
   ngOnInit() {
-    this.meta.updateTag({ name: 'description', content: 'Portfolio of full-stack and AI projects by Carter Moyer — including live React, Angular, Next.js, and Node.js applications deployed on Vercel.' });
-    this.meta.updateTag({ property: 'og:title', content: 'Projects — Carter Moyer' });
+    this.meta.updateTag({ name: 'description', content: 'Portfolio of full-stack and AI projects by Carter Moyer, including live React, Angular, Next.js, and Node.js applications deployed on Vercel.' });
+    this.meta.updateTag({ property: 'og:title', content: 'Projects | Carter Moyer' });
     this.meta.updateTag({ property: 'og:description', content: 'Live projects spanning AI automation, hospitality management, recipe apps, and financial analytics.' });
     this.meta.updateTag({ property: 'og:image', content: 'https://www.carter-portfolio.fyi/images/og-image.jpg' });
     this.meta.updateTag({ property: 'og:image:width', content: '1200' });

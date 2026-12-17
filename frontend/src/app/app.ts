@@ -33,10 +33,11 @@ const routeFade = trigger('routeFade', [
   imports: [RouterOutlet, RouterLink, ChatbotComponent, NavbarComponent, ParticlesComponent, ConnectPanelComponent],
   animations: [routeFade],
   template: `
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <app-particles></app-particles>
     <app-navbar></app-navbar>
 
-    <main class="min-h-screen pt-24 md:pt-32 relative z-10">
+    <main id="main-content" tabindex="-1" class="min-h-screen pt-24 md:pt-32 pb-28 relative z-10">
       <div [@routeFade]="routeKey()">
         <router-outlet></router-outlet>
       </div>
@@ -60,12 +61,12 @@ const routeFade = trigger('routeFade', [
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 lg:gap-32 leading-loose">
           <div class="flex flex-col gap-4">
             <span class="text-white font-black uppercase tracking-[0.3em] fluid-tiny mb-2">Navigation</span>
-            <nav class="flex flex-col gap-1" aria-label="Footer navigation">
-              <a routerLink="/home"     class="nav-link w-fit">Home</a>
-              <a routerLink="/about"    class="nav-link w-fit">About</a>
-              <a routerLink="/projects" class="nav-link w-fit">Projects</a>
-              <a routerLink="/resume"   class="nav-link w-fit">Resume</a>
-              <a routerLink="/contact"  class="nav-link w-fit">Contact</a>
+            <nav class="flex flex-col gap-2" aria-label="Footer navigation">
+              <a routerLink="/home"     class="nav-link w-fit px-4 text-[11px]">Home</a>
+              <a routerLink="/about"    class="nav-link w-fit px-4 text-[11px]">About</a>
+              <a routerLink="/projects" class="nav-link w-fit px-4 text-[11px]">Projects</a>
+              <a routerLink="/resume"   class="nav-link w-fit px-4 text-[11px]">Resume</a>
+              <a routerLink="/contact"  class="nav-link w-fit px-4 text-[11px]">Contact</a>
             </nav>
           </div>
           <div class="flex flex-col items-center md:items-end gap-2 shrink-0">
