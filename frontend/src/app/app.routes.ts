@@ -18,11 +18,6 @@ export const routes: Routes = [
     title: 'Projects — Carter Moyer'
   },
   {
-    path: 'blog',
-    loadComponent: () => import('./blog/blog.component').then(m => m.BlogComponent),
-    title: 'Blog — Carter Moyer'
-  },
-  {
     path: 'resume',
     loadComponent: () => import('./resume/resume.component').then(m => m.ResumeComponent),
     title: 'Resume - Carter Moyer'

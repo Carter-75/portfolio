@@ -35,7 +35,7 @@ export class AboutComponent implements OnInit {
 
   readonly philosophy = "I believe exceptional software is created at the intersection of technical excellence and human-centered design. My approach combines rigorous engineering practices with deep empathy for user needs, resulting in solutions that are not only functionally robust but genuinely valuable to those who use them.";
 
-  readonly bio = `Full-stack engineer with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with certified expertise in data entry and Microsoft Office (Excel, Word, PowerPoint).
+  readonly bio = `Full-stack engineer with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with a Microsoft Office Specialist certification (Excel, Word, PowerPoint) and high-accuracy data entry experience.
 
   I work in Spec-Driven Agentic Development (SDAD), a method I have practiced for 3 years: I write detailed specifications with acceptance criteria, balancing the SQRT variables of scope, quality, resources, and time, then direct AI coding agents to generate the code. My role is manager and verifier: I review, verify, test, and explain everything before it ships, so the software stays production-grade and I can account for every line in it.`;
 
@@ -81,8 +81,7 @@ export class AboutComponent implements OnInit {
   readonly certifications = [
     { title: 'Data Intelligence & Entry', issuer: 'Phoenix Data Portal', icon: '📊', color: '#4f83b8', url: 'https://phoenixwebsites.ai/data' },
     { title: 'Microsoft Office Specialist', issuer: 'Excel, Word, PowerPoint', icon: '📜', color: '#10b981', url: 'https://www.credly.com/badges/836e8596-1ad6-4190-a2b1-37f9183b6602/public_url' },
-    { title: 'Full-Stack Developer', issuer: 'Professional Portfolio', icon: '💻', color: '#8b5cf6', url: 'https://carter-portfolio.fyi/projects' },
-    { title: 'Next.js Expert', issuer: 'Enterprise Deployment', icon: '⚛️', color: '#61dafb', url: null }
+    { title: 'Full-Stack Developer', issuer: 'Professional Portfolio', icon: '💻', color: '#8b5cf6', url: 'https://carter-portfolio.fyi/projects' }
   ];
 
   readonly education = [

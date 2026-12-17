@@ -63,8 +63,7 @@ export class ProjectsComponent implements OnInit {
       title: "Dream Chat",
       description: "Public AI chat website that interprets dreams and answers questions on lucid dreaming, sleep paralysis, the Gateway Process, and Mall World, grounded in a labeled knowledge base.",
       tech: ["Angular 21", "Express", "Node.js", "OpenAI", "Tailwind CSS", "Vercel"],
-      link: "https://dream-chat-tawny.vercel.app/",
-      repo: "https://github.com/Carter-75/dream-chat",
+      link: "https://dreamchat.fyi/",
       requirements: [
         "Answers grounded, never invented: every answer draws on the labeled knowledge base, with sources kept separate by type, so folklore is never passed off as research",
         "Open to anyone instantly: public, no login, no sign up, free",
@@ -83,27 +82,27 @@ export class ProjectsComponent implements OnInit {
     },
     {
       title: "Hospitality OS",
-      description: "Personal project: a full-stack hospitality management system built end-to-end and deployed live, with real-time state synchronization and automated guest workflows.",
+      description: "Personal project: a hotel search and reviews site built solo for a web development class. Browse, search, and filter hotels, compare prices and ratings, save favorites, and read and write reviews. There is no reservation or payment flow; it is a planning and reviews app.",
       tech: ["Node.js", "Express", "Angular", "MongoDB"],
       link: "https://hotel-planner-black.vercel.app/",
       requirements: [
-        "Booking and guest state stays correct when several staff sessions change it at the same time, with no silent overwrites",
-        "Staff see changes in real time, with no refresh",
-        "Access is role-based: authentication and RBAC gate every staff function"
+        "No silent overwrites: simultaneous edits to the same hotel or review cannot clobber each other",
+        "Search works on any fresh database: text indexes are ensured at startup, not by hand",
+        "Access is role-based: authentication and RBAC gate account and admin functions"
       ],
       engineeringValue: [
-        "Architected the backend with optimized MongoDB indexing, designed to handle concurrent booking requests cleanly",
-        "Implemented real-time dashboard with reactive state management in Angular",
-        "Designed secure authentication and role-based access control (RBAC) for staff management"
+        "Built the backend on Express and Mongoose, with the text search index ensured at startup so location search works on any database",
+        "Implemented optimistic locking and atomic updates, so simultaneous changes cannot silently overwrite each other",
+        "Designed secure authentication and role-based access control (RBAC) for accounts and admin moderation"
       ],
       challenge: {
-        problem: "Keeping guest and booking state consistent when several sessions change it at the same time.",
+        problem: "Keeping hotel and review data consistent when several people change it at the same time.",
         solution: "Implemented optimistic locking and atomic database updates, so simultaneous changes cannot silently overwrite each other."
       }
     },
     {
       title: "Visual Identity Infrastructure",
-      description: "Personal design project: a strategic branding and scalable iconography system built to production standards, with grid-based vector construction and multi-format output.",
+      description: "Personal design project: a branding and iconography system built with grid-based vector construction, exported in multiple formats for web and print.",
       tech: ["Adobe Illustrator", "Vector Engineering", "Brand Systems"],
       link: "#",
       requirements: [

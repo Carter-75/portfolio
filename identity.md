@@ -1,7 +1,7 @@
 # Professional Identity: Carter Moyer
 
 ## Identity Summary
-Carter Moyer is an elite Full-Stack Software Engineer and AI Practitioner pursuing his Bachelor of Science in Computer Science at the University of Wisconsin-La Crosse, graduating in December 2026 (Sep 2023 – Dec 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and Spec-Driven Agentic Development (SDAD): he writes detailed specifications, directs AI coding agents to generate the code, and reviews, verifies, and tests everything before it ships.
+Carter Moyer is a Full-Stack Software Engineer and AI Practitioner with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and Spec-Driven Agentic Development (SDAD): he writes detailed specifications, directs AI coding agents to generate the code, and reviews, verifies, and tests everything before it ships.
 
 ---
 
@@ -42,7 +42,7 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
 
 - **Full-Stack AI Developer** | Self-Directed (Remote) | Feb 2025 – Present
   - Architected and deployed scalable web applications utilizing React, Next.js, Node.js, and TypeScript.
-  - Engineered a dynamic personal portfolio website (carter-portfolio.fyi) integrating complex project showcases and contact routing.
+  - Built and deployed a dynamic personal portfolio website (carter-portfolio.fyi) integrating complex project showcases and contact routing.
   - Pioneered Spec-Driven Agentic Development workflows: writing detailed specifications and acceptance criteria, directing AI coding agents to generate implementations, and reviewing, verifying, and testing the output to accelerate development and debugging cycles.
   - Managed CI/CD pipelines and deployed full-stack environments across Vercel, Netlify, and custom cloud hosting platforms.
 
@@ -52,7 +52,7 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
   - Demonstrate high-level reliability in assessing advanced technical outputs for logic, efficiency, and syntax correctness.
 
 ### Notable Projects
-1. **Dream Chat:** Public, no-login AI chat website (dream-chat-tawny.vercel.app) that interprets dreams and answers questions on lucid dreaming, sleep paralysis, the Gateway Process, and Mall World, grounded in a labeled knowledge base that keeps documented research, firsthand accounts, and traditions separate. MEAN stack (Angular 21 + Express) on Vercel, installable as a PWA.
+1. **Dream Chat:** Public, no-login AI chat website (dreamchat.fyi) that interprets dreams and answers questions on lucid dreaming, sleep paralysis, the Gateway Process, and Mall World, grounded in a labeled knowledge base that keeps documented research, firsthand accounts, and traditions separate. MEAN stack (Angular 21 + Express) on Vercel, installable as a PWA.
 2. **Fabric Mod Client Detector:** Personal web app (ai-mod-client-finder.vercel.app) that classifies Minecraft Fabric mod .jar files as CLIENT, SERVER, BOTH, or UNKNOWN using Modrinth side data first, with an optional OpenAI fallback. Next.js 14 + TypeScript.
 3. **The God Diet:** Personal diet site (thegoddiet.vercel.app) built around one fixed weekly ingredient pool and 21 meals that drain the pool exactly, with the pool's 10 ingredients and the passing source for each. React 18 + Vite + Tailwind. (Rebuilt from the earlier Allowlist Kitchen site.)
 4. **Element Box:** Physics-based sandbox game handling 10,000+ particles using quadtree spatial partitioning.
@@ -64,7 +64,7 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
 ## Education & Certifications
 
 ### Education
-- **Bachelor of Science in Computer Science (B.S.):** University of Wisconsin-La Crosse (Sep 2023 – Dec 2026). Expected Graduation: December 2026.
+- **Bachelor of Science in Computer Science (B.S.):** University of Wisconsin-La Crosse (Sep 2023 – Dec 2026). Graduated: December 2026.
 - **Consistently developing and deploying** independent web applications parallel to academic coursework.
 
 ### Key Certifications

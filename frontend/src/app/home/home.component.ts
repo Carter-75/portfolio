@@ -64,10 +64,10 @@ export class HomeComponent implements OnInit {
 
 
   readonly stats = [
-    { value: '10+',   label: 'Live Projects',  gradient: false },
+    { value: '8',   label: 'Live Project Demos',  gradient: false },
     { value: '3',   label: 'Years of AI-Workflow Experience',  gradient: false },
-    { value: 'Elite', label: 'Architecture',    gradient: true  },
-    { value: '<24h', label: 'Response Time',   gradient: false },
+    { value: 'Full-Stack', label: 'Architecture',    gradient: true  },
+    { value: 'Dec 2026', label: 'B.S. Graduate',   gradient: false },
   ];
 
   readonly techStack = ['JavaScript', 'TypeScript', 'Java', 'Python', 'C', 'SQL', 'MongoDB', 'PowerShell', 'Full-Stack Dev'];
