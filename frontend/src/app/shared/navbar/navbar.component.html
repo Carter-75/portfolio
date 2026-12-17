@@ -29,7 +29,8 @@
   <div class="hidden lg:flex items-center gap-12" role="list">
     <a routerLink="/home"     routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">Home</a>
     <a routerLink="/about"    routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">About</a>
-    <a routerLink="/projects" routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">Projects</a>
+    <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore.
+    <a routerLink="/projects" routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">Projects</a> -->
     <a routerLink="/resume"   routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">Resume</a>
     <a routerLink="/contact"  routerLinkActive="text-white !after:w-full" class="nav-link" role="listitem">Contact</a>
   </div>
@@ -94,10 +95,11 @@
        class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
       About
     </a>
+    <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore.
     <a routerLink="/projects" (click)="closeMenu()" role="listitem"
        class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
       Projects
-    </a>
+    </a> -->
     <a routerLink="/resume"  (click)="closeMenu()" role="listitem"
        class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
       Resume

@@ -64,7 +64,8 @@ const routeFade = trigger('routeFade', [
             <nav class="flex flex-col gap-2" aria-label="Footer navigation">
               <a routerLink="/home"     class="nav-link w-fit px-4 text-[11px]">Home</a>
               <a routerLink="/about"    class="nav-link w-fit px-4 text-[11px]">About</a>
-              <a routerLink="/projects" class="nav-link w-fit px-4 text-[11px]">Projects</a>
+              <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore.
+              <a routerLink="/projects" class="nav-link w-fit px-4 text-[11px]">Projects</a> -->
               <a routerLink="/resume"   class="nav-link w-fit px-4 text-[11px]">Resume</a>
               <a routerLink="/contact"  class="nav-link w-fit px-4 text-[11px]">Contact</a>
             </nav>

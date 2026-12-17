@@ -12,11 +12,13 @@ export const routes: Routes = [
     loadComponent: () => import('./about/about.component').then(m => m.AboutComponent),
     title: 'About | Carter Moyer'
   },
-  {
-    path: 'projects',
-    loadComponent: () => import('./projects/projects.component').then(m => m.ProjectsComponent),
-    title: 'Projects | Carter Moyer'
-  },
+  // Projects page hidden on Dec 16, 2026 at Carter's direction. The route is
+  // commented out, not deleted, so the page can be restored by uncommenting.
+  // {
+  //   path: 'projects',
+  //   loadComponent: () => import('./projects/projects.component').then(m => m.ProjectsComponent),
+  //   title: 'Projects | Carter Moyer'
+  // },
   {
     path: 'resume',
     loadComponent: () => import('./resume/resume.component').then(m => m.ResumeComponent),
