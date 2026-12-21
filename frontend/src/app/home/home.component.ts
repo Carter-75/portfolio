@@ -152,7 +152,6 @@ export class HomeComponent implements OnInit {
     tl
       .from('.hero-glow-1', { opacity: 0, scale: 0.7, duration: 2.0 }, 0)
       .from('.hero-glow-2', { opacity: 0, scale: 0.7, duration: 2.0 }, 0.30)
-      .from('.hero-label',  { opacity: 0, y: 20,    duration: 0.65 }, 0.15)
       .from('.hero-h1',     { opacity: 0, y: 50,    duration: 0.90, ease: 'power4.out' }, 0.32)
       .from('.hero-sub',    { opacity: 0, y: 30,    duration: 0.70 }, 0.58)
       .from('.hero-cta',    { opacity: 0, y: 25,    duration: 0.65 }, 0.78)
