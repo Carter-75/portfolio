@@ -82,7 +82,7 @@ export class ContactComponent implements OnInit {
       const el = document.querySelector(sel);
       if (!el) return;
       gsap.timeline()
-        .to(el, { x: -9, borderColor: '#ef4444', duration: 0.07 })
+        .to(el, { x: -9, borderColor: '#DC2626', duration: 0.07 })
         .to(el, { x:  9, duration: 0.07 })
         .to(el, { x: -6, duration: 0.07 })
         .to(el, { x:  6, duration: 0.07 })

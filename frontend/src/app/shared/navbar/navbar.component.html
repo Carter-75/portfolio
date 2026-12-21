@@ -1,7 +1,7 @@
 <!-- Route progress bar — GSAP controls visibility and scale -->
 <div class="absolute top-0 left-0 right-0 h-[2px] z-10 pointer-events-none overflow-hidden">
   <div #progressBar
-       class="h-full bg-gradient-to-r from-blue-500 via-blue-400 to-blue-300 shadow-[0_0_8px_rgba(79,131,184,0.9)] will-change-transform">
+       class="h-full bg-gradient-to-r from-fire-500 via-fire-400 to-fire-300 shadow-[0_0_8px_rgba(255,77,0,0.9)] will-change-transform">
   </div>
 </div>
 
@@ -12,16 +12,16 @@
        (click)="handleLogoClick()"
        role="link"
        aria-label="Carter Moyer, go to home">
-    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-700 to-blue-500 flex items-center justify-center
-                font-black text-white shadow-xl shadow-blue-900/40 group-hover:scale-105 transition-transform duration-500"
+    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-fire-700 to-fire-500 flex items-center justify-center
+                font-black text-white shadow-xl shadow-fire-900/40 group-hover:scale-105 transition-transform duration-500"
          aria-hidden="true">
       CM
     </div>
     <div class="flex flex-col">
       <span class="text-base font-black tracking-tight text-white leading-none">
-        Carter <span class="text-blue-600">Moyer</span>
+        Carter <span class="text-fire-600">Moyer</span>
       </span>
-      <span class="fluid-tiny font-bold text-slate-500 uppercase tracking-[0.2em] mt-1">Software Architecture</span>
+      <span class="fluid-tiny font-bold text-zinc-400 uppercase tracking-[0.2em] mt-1">Software Architecture</span>
     </div>
   </div>
 
@@ -57,7 +57,7 @@
   <!-- Connect (expands the footer icon bar) + Desktop CTA -->
   <div class="hidden lg:flex items-center gap-4">
     <button (click)="connectGo()" aria-label="Connect with Carter Moyer"
-       class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 hover:border-blue-500/50 text-slate-300 hover:text-white font-bold text-xs tracking-widest uppercase transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2.5 press-spring">
+       class="px-6 py-3 rounded-xl bg-zinc-900 border border-white/10 hover:border-fire-500/50 text-zinc-300 hover:text-white font-bold text-xs tracking-widest uppercase transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2.5 press-spring">
       <svg class="w-[16px] h-[16px]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <circle cx="6" cy="12" r="2.5" />
         <circle cx="17" cy="6" r="2.5" />
@@ -67,8 +67,8 @@
       Connect
     </button>
     <a routerLink="/resume"
-       class="px-8 py-3 rounded-xl bg-blue-700 hover:bg-blue-600 text-white font-bold text-xs tracking-widest uppercase
-              shadow-lg shadow-blue-900/20 transition-all duration-300 min-h-[44px] flex items-center press-spring">
+       class="px-8 py-3 rounded-xl bg-fire-700 hover:bg-fire-600 text-white font-bold text-xs tracking-widest uppercase
+              shadow-lg shadow-fire-900/20 transition-all duration-300 min-h-[44px] flex items-center press-spring">
       Get Resume
     </a>
   </div>
@@ -83,45 +83,45 @@
      aria-modal="true"
      aria-label="Navigation menu"
      (keydown)="onMenuKeydown($event)"
-     class="lg:hidden fixed inset-0 z-[90] bg-slate-950/95 backdrop-blur-3xl animate-fade-in
+     class="lg:hidden fixed inset-0 z-[90] bg-obsidian/95 backdrop-blur-3xl animate-fade-in
             flex flex-col items-center justify-center gap-4 p-10">
 
   <div class="flex flex-col items-center gap-2 w-full" role="list">
     <a routerLink="/home"     (click)="closeMenu()" role="listitem"
-       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
+       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-fire-500 transition-colors min-h-[44px] flex items-center justify-center">
       Home
     </a>
     <a routerLink="/about"    (click)="closeMenu()" role="listitem"
-       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
+       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-fire-500 transition-colors min-h-[44px] flex items-center justify-center">
       About
     </a>
     <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore.
     <a routerLink="/projects" (click)="closeMenu()" role="listitem"
-       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
+       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-fire-500 transition-colors min-h-[44px] flex items-center justify-center">
       Projects
     </a> -->
     <a routerLink="/resume"  (click)="closeMenu()" role="listitem"
-       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
+       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-fire-500 transition-colors min-h-[44px] flex items-center justify-center">
       Resume
     </a>
     <a routerLink="/contact"  (click)="closeMenu()" role="listitem"
-       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-blue-500 transition-colors min-h-[44px] flex items-center justify-center">
+       class="w-full text-center py-4 text-3xl font-black !text-white hover:text-fire-500 transition-colors min-h-[44px] flex items-center justify-center">
       Contact
     </a>
   </div>
 
   <div class="mt-8 flex flex-col items-center gap-4">
     <button (click)="connectGo()"
-       class="px-12 py-5 rounded-2xl bg-slate-900 border border-white/10 text-white font-black uppercase tracking-widest text-sm min-h-[44px] flex items-center justify-center gap-3 w-full">
+       class="px-12 py-5 rounded-2xl bg-zinc-900 border border-white/10 text-white font-black uppercase tracking-widest text-sm min-h-[44px] flex items-center justify-center gap-3 w-full">
       Connect
     </button>
     <a routerLink="/resume" (click)="closeMenu()"
-       class="px-12 py-5 rounded-2xl bg-blue-700 text-white font-black uppercase tracking-widest text-sm
-              shadow-xl shadow-blue-900/40 min-h-[44px] flex items-center">
+       class="px-12 py-5 rounded-2xl bg-fire-700 text-white font-black uppercase tracking-widest text-sm
+              shadow-xl shadow-fire-900/40 min-h-[44px] flex items-center">
       View Resume
     </a>
     <button (click)="closeMenu()"
-            class="text-slate-600 hover:text-slate-400 transition-colors text-sm font-bold uppercase tracking-widest min-h-[44px] flex items-center"
+            class="text-zinc-400 hover:text-zinc-400 transition-colors text-sm font-bold uppercase tracking-widest min-h-[44px] flex items-center"
             aria-label="Close navigation menu">
       Close
     </button>

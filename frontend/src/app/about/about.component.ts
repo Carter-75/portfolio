@@ -79,10 +79,10 @@ export class AboutComponent implements OnInit {
   ];
 
   readonly certifications = [
-    { title: 'Data Intelligence & Entry', issuer: 'Phoenix Data Portal', icon: '📊', color: '#4f83b8', url: 'https://phoenixwebsites.ai/data' },
+    { title: 'Data Intelligence & Entry', issuer: 'Phoenix Data Portal', icon: '📊', color: '#FF4D00', url: 'https://phoenixwebsites.ai/data' },
     { title: 'Microsoft Office Specialist', issuer: 'Excel, Word, PowerPoint', icon: '📜', color: '#10b981', url: 'https://www.credly.com/badges/836e8596-1ad6-4190-a2b1-37f9183b6602/public_url' },
     // Certification entry hidden Dec 16, 2026 because its link points at the hidden Projects page (Carter's direction); uncomment to restore.
-    // { title: 'Full-Stack Developer', issuer: 'Professional Portfolio', icon: '💻', color: '#8b5cf6', url: 'https://carter-portfolio.fyi/projects' }
+    // { title: 'Full-Stack Developer', issuer: 'Professional Portfolio', icon: '💻', color: '#FF4D00', url: 'https://carter-portfolio.fyi/projects' }
   ];
 
   readonly education = [

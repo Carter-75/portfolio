@@ -3,8 +3,9 @@ import { CommonModule } from '@angular/common';
 import { loadProton } from '../animation/anim-loader';
 
 // Fixed full-screen background dust, driven by the Proton particle
-// engine (vendored, lazily loaded). Slow steel-blue motes drift across
-// the viewport and fade out over their life; a sparse few are off-white.
+// engine (vendored, lazily loaded). Slow ember-orange sparks drift
+// across the viewport and fade out over their life; a sparse few are
+// off-white.
 // The field pauses while the document is hidden and is never started
 // under prefers-reduced-motion. If the player fails to load, the page
 // simply keeps its plain background.
@@ -118,9 +119,9 @@ export class ParticlesComponent implements AfterViewInit, OnDestroy {
     emitter.addInitialize(
       new Proton.Velocity(new Proton.Span(4, 14), new Proton.Span(0, 360), 'polar')
     );
-    // Weighted toward the two steel blues; off-white appears sparsely.
+    // Weighted toward fire and ember orange; off-white appears sparsely.
     emitter.addBehaviour(
-      new Proton.Color(['#4f83b8', '#33587e', '#4f83b8', '#33587e', '#f8fafc'])
+      new Proton.Color(['#FF4D00', '#EA580C', '#FF4D00', '#DC2626', '#FAFAFA'])
     );
     emitter.addBehaviour(new Proton.Alpha(new Proton.Span(0.25, 0.55), 0));
     emitter.addBehaviour(new Proton.RandomDrift(10, 10, 0.35));

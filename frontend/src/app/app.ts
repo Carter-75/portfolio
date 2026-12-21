@@ -43,14 +43,14 @@ const routeFade = trigger('routeFade', [
       </div>
     </main>
 
-    <footer class="py-16 px-6 md:py-32 md:px-8 border-t border-white/5 bg-slate-950 relative z-10">
+    <footer class="py-16 px-6 md:py-32 md:px-8 border-t border-white/5 bg-obsidian relative z-10">
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-10 md:gap-16">
         <div class="flex flex-col gap-6 max-w-sm">
           <div class="flex items-center gap-4">
-            <div class="w-10 h-10 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center font-black text-white shadow-2xl" aria-hidden="true">CM</div>
-            <span class="text-xl font-black tracking-tight text-white italic">Carter <span class="text-blue-600">Moyer</span></span>
+            <div class="w-10 h-10 rounded-xl bg-zinc-900 border border-white/10 flex items-center justify-center font-black text-white shadow-2xl" aria-hidden="true">CM</div>
+            <span class="text-xl font-black tracking-tight text-white italic">Carter <span class="text-fire-600">Moyer</span></span>
           </div>
-          <p class="text-slate-500 text-sm font-medium leading-relaxed">
+          <p class="text-zinc-400 text-sm font-medium leading-relaxed">
             Architecting high-performance applications with a relentless focus on technical excellence.
           </p>
           <div class="mt-2">
@@ -71,7 +71,7 @@ const routeFade = trigger('routeFade', [
             </nav>
           </div>
           <div class="flex flex-col items-center md:items-end gap-2 shrink-0">
-            <p class="fluid-tiny font-black text-slate-700 uppercase tracking-[0.4em]">© 2026 Carter Moyer</p>
+            <p class="fluid-tiny font-black text-zinc-700 uppercase tracking-[0.4em]">© 2026 Carter Moyer</p>
           </div>
         </div>
       </div>

@@ -2,8 +2,15 @@
 <section class="relative min-h-[calc(100svh-5rem)] flex items-center overflow-hidden">
 
   <!-- Background glows — opacity animated by GSAP from 0 -->
-  <div class="hero-glow-1 absolute -z-10 w-[700px] h-[700px] rounded-full blur-[150px] opacity-0 bg-blue-600/20 -top-32 -left-32 pointer-events-none will-change-transform"></div>
-  <div class="hero-glow-2 absolute -z-10 w-[500px] h-[500px] rounded-full blur-[120px] opacity-0 bg-blue-500/20 bottom-0 right-0 pointer-events-none will-change-transform"></div>
+  <div class="hero-glow-1 absolute -z-10 w-[700px] h-[700px] rounded-full blur-[150px] opacity-0 bg-fire-600/20 -top-32 -left-32 pointer-events-none will-change-transform"></div>
+  <div class="hero-glow-2 absolute -z-10 w-[500px] h-[500px] rounded-full blur-[120px] opacity-0 bg-fire-500/20 bottom-0 right-0 pointer-events-none will-change-transform"></div>
+
+  <!-- Phoenix artwork from the approved redesign mock (Dec 21, 2026):
+       right side of the hero, behind the copy; quiet on small screens. -->
+  <img src="assets/phoenix-hero.webp" alt="" aria-hidden="true" draggable="false"
+       style="-webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, black 52%, transparent 79%); mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, black 52%, transparent 79%);"
+       class="pointer-events-none select-none absolute -z-10 top-1/2 -translate-y-1/2 right-0
+              h-[115%] w-auto max-w-none object-contain opacity-25 md:opacity-50 lg:opacity-90">
 
   <div class="max-w-7xl mx-auto w-full px-6 sm:px-12 lg:px-24 py-12 sm:py-20
               grid lg:grid-cols-[1fr_440px] xl:grid-cols-[1fr_500px] gap-16 items-center">
@@ -13,7 +20,7 @@
 
       <!-- Availability badge -->
       <div class="hero-label inline-flex items-center gap-2.5 mb-8 px-4 py-2
-                  rounded-full bg-blue-950/60 border border-blue-800/40 backdrop-blur-xl">
+                  rounded-full bg-fire-950/60 border border-fire-800/40 backdrop-blur-xl">
         <span class="relative flex h-2 w-2">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
@@ -29,9 +36,9 @@
       </h1>
 
       <!-- Sub-headline -->
-      <p class="hero-sub fluid-p text-slate-400 mb-12 max-w-lg mx-auto md:mx-0 font-medium leading-relaxed">
+      <p class="hero-sub fluid-p text-zinc-400 mb-12 max-w-lg mx-auto md:mx-0 font-medium leading-relaxed">
         I build scalable web applications that solve complex technical problems with 
-        <strong class="text-slate-200 font-bold">precision engineering.</strong> 
+        <strong class="text-zinc-200 font-bold">precision engineering.</strong> 
         Focused on high-performance delivery and production-grade reliability.
       </p>
 
@@ -48,7 +55,7 @@
         </a> -->
         <a routerLink="/contact"
            class="w-full sm:w-auto flex items-center justify-center px-12 py-6 rounded-2xl border border-white/10
-                  hover:border-blue-500/40 text-white font-black uppercase tracking-[0.3em] text-[10px]
+                  hover:border-fire-500/40 text-white font-black uppercase tracking-[0.3em] text-[10px]
                   transition-all duration-300 hover:bg-white/5"
            aria-label="Send a message to get started">
           Get Started
@@ -58,29 +65,29 @@
       <!-- Specialized Link to Phoenix Websites & Data Portal -->
       <div class="hero-cta mt-12 pt-8 border-t border-white/5 flex flex-wrap gap-4 justify-center md:justify-start">
         <a href="https://phoenixwebsites.ai" target="_blank" rel="noopener noreferrer"
-           class="group relative inline-flex items-center gap-5 p-1 pr-6 rounded-2xl bg-blue-600/10 border border-blue-500/20 hover:border-blue-500/40 transition-all duration-500 overflow-hidden"
+           class="group relative inline-flex items-center gap-5 p-1 pr-6 rounded-2xl bg-fire-600/10 border border-fire-500/20 hover:border-fire-500/40 transition-all duration-500 overflow-hidden"
            aria-label="Visit Phoenix Websites, Official Venture">
-          <div class="absolute inset-0 bg-gradient-to-r from-blue-600/0 via-blue-600/5 to-blue-600/0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
-          <div class="w-12 h-12 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-lg shadow-blue-900/40 group-hover:scale-105 transition-transform" aria-hidden="true">
+          <div class="absolute inset-0 bg-gradient-to-r from-fire-600/0 via-fire-600/5 to-fire-600/0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+          <div class="w-12 h-12 rounded-xl bg-fire-600 flex items-center justify-center text-white shadow-lg shadow-fire-900/40 group-hover:scale-105 transition-transform" aria-hidden="true">
             <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
             </svg>
           </div>
           <div class="text-left">
             <p class="text-white font-black text-sm tracking-tight leading-none mb-1">Phoenix Websites</p>
-            <p class="text-blue-500/80 text-[10px] font-bold uppercase tracking-widest">Visit Official Venture →</p>
+            <p class="text-fire-500/80 text-[10px] font-bold uppercase tracking-widest">Visit Official Venture →</p>
           </div>
         </a>
 
         <a href="https://phoenixwebsites.ai/data" target="_blank" rel="noopener noreferrer"
-           class="group relative inline-flex items-center gap-5 p-1 pr-6 rounded-2xl bg-slate-900/60 border border-white/10 hover:border-blue-500/40 transition-all duration-500 overflow-hidden"
+           class="group relative inline-flex items-center gap-5 p-1 pr-6 rounded-2xl bg-zinc-900/60 border border-white/10 hover:border-fire-500/40 transition-all duration-500 overflow-hidden"
            aria-label="Visit Phoenix Data Intelligence & Entry Portal">
-          <div class="w-12 h-12 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform text-lg" aria-hidden="true">
+          <div class="w-12 h-12 rounded-xl bg-obsidian border border-white/10 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform text-lg" aria-hidden="true">
             📊
           </div>
           <div class="text-left">
             <p class="text-white font-black text-sm tracking-tight leading-none mb-1">Data Portal</p>
-            <p class="text-slate-400 text-[10px] font-bold uppercase tracking-widest">Data Entry & Datasets →</p>
+            <p class="text-zinc-400 text-[10px] font-bold uppercase tracking-widest">Data Entry & Datasets →</p>
           </div>
         </a>
       </div>
@@ -100,30 +107,30 @@
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
             </span>
-            <span class="text-slate-400 text-xs font-black uppercase tracking-[0.3em]">Open to Opportunities</span>
+            <span class="text-zinc-400 text-xs font-black uppercase tracking-[0.3em]">Open to Opportunities</span>
           </div>
 
           <!-- Stats 2 × 2 grid -->
           <div class="grid grid-cols-2 gap-3 mb-8">
             @for (stat of stats; track stat.label) {
-              <div class="bg-slate-950/70 rounded-2xl p-5 border border-white/5
-                          hover:border-blue-500/20 transition-all duration-500 group">
+              <div class="bg-obsidian/70 rounded-2xl p-5 border border-white/5
+                          hover:border-fire-500/20 transition-all duration-500 group">
                 <div class="text-3xl xl:text-4xl font-black mb-1.5 transition-colors duration-300"
-                     [class]="stat.gradient ? 'gradient-text' : 'text-white group-hover:text-blue-100'">
+                     [class]="stat.gradient ? 'gradient-text' : 'text-white group-hover:text-fire-100'">
                   {{ stat.value }}
                 </div>
-                <div class="text-slate-400 text-xs font-bold uppercase tracking-wider">{{ stat.label }}</div>
+                <div class="text-zinc-400 text-xs font-bold uppercase tracking-wider">{{ stat.label }}</div>
               </div>
             }
           </div>
 
           <!-- Tech stack pills -->
           <div class="border-t border-white/5 pt-6">
-            <p class="text-slate-400 text-[10px] font-black uppercase tracking-[0.35em] mb-4">Core Stack</p>
+            <p class="text-zinc-400 text-[10px] font-black uppercase tracking-[0.35em] mb-4">Core Stack</p>
             <div class="flex flex-wrap gap-2">
               @for (tech of techStack; track tech) {
-                <span class="px-3 py-1.5 rounded-lg bg-slate-900/80 border border-white/5
-                             text-slate-400 text-xs font-bold hover:text-blue-400 hover:border-blue-500/30
+                <span class="px-3 py-1.5 rounded-lg bg-zinc-900/80 border border-white/5
+                             text-zinc-400 text-xs font-bold hover:text-fire-400 hover:border-fire-500/30
                              transition-all duration-300 cursor-default select-none">
                   {{ tech }}
                 </span>
@@ -135,7 +142,7 @@
         <!-- Floating accent: degree -->
         <div class="absolute -bottom-4 -left-6 px-5 py-3 rounded-xl glass-effect border border-white/10 shadow-2xl">
           <div class="text-xs font-black text-white uppercase tracking-wider leading-tight">B.S. CS</div>
-          <div class="text-slate-400 text-[10px] font-bold uppercase tracking-[0.2em] mt-0.5">UW-La Crosse · Dec 2026</div>
+          <div class="text-zinc-400 text-[10px] font-bold uppercase tracking-[0.2em] mt-0.5">UW-La Crosse · Dec 2026</div>
         </div>
       </div>
     </div>
@@ -148,16 +155,16 @@
   <div class="max-w-4xl mx-auto px-6">
     <div class="text-center mb-16">
       <h2 scrollReveal class="fluid-h2 font-black text-white mb-6 tracking-tighter">Capabilities <span class="gradient-text">Overview</span></h2>
-      <p scrollReveal [srDelay]="0.1" class="text-slate-400 text-lg font-medium">Select a technical challenge to see how I architect modern software solutions.</p>
+      <p scrollReveal [srDelay]="0.1" class="text-zinc-400 text-lg font-medium">Select a technical challenge to see how I architect modern software solutions.</p>
     </div>
 
-    <div class="premium-card p-6 sm:p-12 rounded-[3rem] border-blue-500/20 bg-slate-900/40 backdrop-blur-3xl relative overflow-hidden">
+    <div class="premium-card p-6 sm:p-12 rounded-[3rem] border-fire-500/20 bg-zinc-900/40 backdrop-blur-3xl relative overflow-hidden">
       <!-- Step 1: Selection -->
       @if (simulatorStep() === 1) {
         <div class="grid sm:grid-cols-3 gap-6">
           @for (goal of goals; track goal.id) {
             <button (click)="startSimulation(goal.id)"
-                    class="w-full p-5 sm:p-8 rounded-2xl bg-slate-950 border border-white/5 hover:border-blue-500/40 transition-all group text-center">
+                    class="w-full p-5 sm:p-8 rounded-2xl bg-obsidian border border-white/5 hover:border-fire-500/40 transition-all group text-center">
               <div class="text-4xl mb-4 group-hover:scale-125 transition-transform">{{ goal.icon }}</div>
               <div class="text-white font-black text-sm uppercase tracking-widest">{{ goal.label }}</div>
             </button>
@@ -170,16 +177,16 @@
         <div class="text-center py-8">
           @if (isSimulating()) {
             <div class="flex flex-col items-center gap-6">
-              <div class="w-12 h-12 rounded-full border-4 border-blue-600/20 border-t-blue-600 animate-spin"></div>
-              <p class="text-blue-500 font-black uppercase tracking-[0.3em] animate-pulse">Loading Details...</p>
+              <div class="w-12 h-12 rounded-full border-4 border-fire-600/20 border-t-fire-600 animate-spin"></div>
+              <p class="text-fire-500 font-black uppercase tracking-[0.3em] animate-pulse">Loading Details...</p>
             </div>
           } @else {
             <div scrollReveal class="space-y-8">
-              <div class="inline-block px-4 py-1 rounded-full bg-blue-600/10 border border-blue-500/30 text-blue-500 text-[10px] font-black uppercase tracking-widest">Optimized Result</div>
+              <div class="inline-block px-4 py-1 rounded-full bg-fire-600/10 border border-fire-500/30 text-fire-500 text-[10px] font-black uppercase tracking-widest">Optimized Result</div>
               <p class="text-white text-xl sm:text-2xl font-medium leading-relaxed max-w-2xl mx-auto">
                 "{{ simResult() }}"
               </p>
-              <button (click)="resetSimulator()" class="text-slate-400 hover:text-white text-xs font-black uppercase tracking-[0.2em] transition-colors underline underline-offset-8">Try Another Goal</button>
+              <button (click)="resetSimulator()" class="text-zinc-400 hover:text-white text-xs font-black uppercase tracking-[0.2em] transition-colors underline underline-offset-8">Try Another Goal</button>
             </div>
           }
         </div>
@@ -192,39 +199,39 @@
 </section>
 
 <!-- ─── The Problem & Solution ─────────────────────────────────────────── -->
-<section class="section-spacing relative overflow-hidden bg-slate-950/40">
+<section class="section-spacing relative overflow-hidden bg-obsidian/40">
   <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 relative z-10">
     <div class="grid lg:grid-cols-2 gap-24 items-center">
       <div scrollReveal [srX]="-30">
-        <p class="fluid-tiny font-black text-blue-500 uppercase tracking-[0.4em] mb-6">The Challenge</p>
-        <h2 class="fluid-h2 font-black text-white mb-8 tracking-tighter">Modern problems require <span class="text-blue-500/80">modern architecture.</span></h2>
-        <p class="text-slate-400 text-lg sm:text-xl font-medium leading-relaxed mb-8">
+        <p class="fluid-tiny font-black text-fire-500 uppercase tracking-[0.4em] mb-6">The Challenge</p>
+        <h2 class="fluid-h2 font-black text-white mb-8 tracking-tighter">Modern problems require <span class="text-fire-500/80">modern architecture.</span></h2>
+        <p class="text-zinc-400 text-lg sm:text-xl font-medium leading-relaxed mb-8">
           Slow load times and legacy architectures are the silent killers of digital success. 
           I build systems that are optimized for speed, intelligence, and long-term scalability.
         </p>
       </div>
-      <div scrollReveal [srX]="30" class="glass-effect p-6 sm:p-12 rounded-[3rem] border-blue-500/20 bg-blue-600/5 shadow-2xl">
-        <p class="fluid-tiny font-black text-blue-500 uppercase tracking-[0.4em] mb-6">The Solution</p>
+      <div scrollReveal [srX]="30" class="glass-effect p-6 sm:p-12 rounded-[3rem] border-fire-500/20 bg-fire-600/5 shadow-2xl">
+        <p class="fluid-tiny font-black text-fire-500 uppercase tracking-[0.4em] mb-6">The Solution</p>
         <ul class="space-y-6">
           <li class="flex gap-4">
-            <span class="text-blue-500 font-black text-xl">✓</span>
+            <span class="text-fire-500 font-black text-xl">✓</span>
             <div>
               <p class="text-white font-black text-lg leading-tight mb-1">High Performance</p>
-              <p class="text-slate-400 text-sm font-medium">Optimized images, split code, and edge delivery, so pages load fast on real phones.</p>
+              <p class="text-zinc-400 text-sm font-medium">Optimized images, split code, and edge delivery, so pages load fast on real phones.</p>
             </div>
           </li>
           <li class="flex gap-4">
-            <span class="text-blue-500 font-black text-xl">✓</span>
+            <span class="text-fire-500 font-black text-xl">✓</span>
             <div>
               <p class="text-white font-black text-lg leading-tight mb-1">Automated Workflows</p>
-              <p class="text-slate-400 text-sm font-medium">Streamline business logic with robust integrations.</p>
+              <p class="text-zinc-400 text-sm font-medium">Streamline business logic with robust integrations.</p>
             </div>
           </li>
           <li class="flex gap-4">
-            <span class="text-blue-500 font-black text-xl">✓</span>
+            <span class="text-fire-500 font-black text-xl">✓</span>
             <div>
               <p class="text-white font-black text-lg leading-tight mb-1">Scalable Infrastructure</p>
-              <p class="text-slate-400 text-sm font-medium">Built for the future with clean, maintainable codebases.</p>
+              <p class="text-zinc-400 text-sm font-medium">Built for the future with clean, maintainable codebases.</p>
             </div>
           </li>
         </ul>
@@ -238,7 +245,7 @@
   <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24">
     <div class="text-center mb-24">
       <h2 scrollReveal class="fluid-h2 font-black text-white mb-6 tracking-tighter">Your Path to Results</h2>
-      <p scrollReveal [srDelay]="0.1" class="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
+      <p scrollReveal [srDelay]="0.1" class="text-zinc-400 text-lg font-medium max-w-2xl mx-auto">
         Building high-performance software doesn't have to be complicated. Here is how we get started.
       </p>
     </div>
@@ -246,30 +253,30 @@
     <div class="grid md:grid-cols-3 gap-12 sm:gap-16">
       <!-- Step 1 -->
       <div scrollReveal [srDelay]="0" class="relative group">
-        <div class="text-8xl font-black text-blue-500/30 absolute -top-12 -left-4 group-hover:text-blue-500/50 transition-colors">01</div>
+        <div class="text-8xl font-black text-fire-500/30 absolute -top-12 -left-4 group-hover:text-fire-500/50 transition-colors">01</div>
         <div class="relative z-10">
           <h3 class="text-2xl font-black text-white mb-4 tracking-tight">System Strategy</h3>
-          <p class="text-slate-400 font-medium leading-relaxed">
+          <p class="text-zinc-400 font-medium leading-relaxed">
             We map out your business goals, identify automation opportunities, and define the technical roadmap.
           </p>
         </div>
       </div>
       <!-- Step 2 -->
       <div scrollReveal [srDelay]="0.1" class="relative group">
-        <div class="text-8xl font-black text-blue-500/30 absolute -top-12 -left-4 group-hover:text-blue-500/50 transition-colors">02</div>
+        <div class="text-8xl font-black text-fire-500/30 absolute -top-12 -left-4 group-hover:text-fire-500/50 transition-colors">02</div>
         <div class="relative z-10">
           <h3 class="text-2xl font-black text-white mb-4 tracking-tight">Rapid Implementation</h3>
-          <p class="text-slate-400 font-medium leading-relaxed">
+          <p class="text-zinc-400 font-medium leading-relaxed">
             I build your infrastructure on the MEAN stack (MongoDB, Express, Angular, and Node.js), the same stack behind the Phoenix platform, integrating custom solutions for immediate utility.
           </p>
         </div>
       </div>
       <!-- Step 3 -->
       <div scrollReveal [srDelay]="0.2" class="relative group">
-        <div class="text-8xl font-black text-blue-500/30 absolute -top-12 -left-4 group-hover:text-blue-500/50 transition-colors">03</div>
+        <div class="text-8xl font-black text-fire-500/30 absolute -top-12 -left-4 group-hover:text-fire-500/50 transition-colors">03</div>
         <div class="relative z-10">
           <h3 class="text-2xl font-black text-white mb-4 tracking-tight">Scale & Optimize</h3>
-          <p class="text-slate-400 font-medium leading-relaxed">
+          <p class="text-zinc-400 font-medium leading-relaxed">
             We launch, monitor performance, and iterate to ensure your systems are driving measurable business growth.
           </p>
         </div>
@@ -280,41 +287,41 @@
 </section>
 
 <!-- ─── Content Depth ───────────────────────────────────────────────────────── -->
-<section class="section-spacing bg-slate-950/50 relative overflow-hidden">
+<section class="section-spacing bg-obsidian/50 relative overflow-hidden">
   <div class="max-w-4xl mx-auto px-6 relative z-10">
     <h2 scrollReveal class="fluid-h2 mb-12 tracking-tight">Strategic Engineering for <span class="gradient-text">Modern Growth</span></h2>
     
-    <div scrollReveal [srDelay]="0.1" class="prose prose-invert prose-lg text-slate-400 space-y-8 font-medium leading-relaxed">
+    <div scrollReveal [srDelay]="0.1" class="prose prose-invert prose-lg text-zinc-400 space-y-8 font-medium leading-relaxed">
       <p>
         In an era where digital presence defines business success, a generic website is no longer sufficient. I specialize in architecting 
         <strong class="text-white">high-performance web applications</strong> that bridge the gap between complex technical requirements and 
-        intuitive user experiences. By leveraging the power of the <strong class="text-blue-400">MEAN stack</strong> (MongoDB, Express, Angular, and Node.js) and 
-        <strong class="text-blue-400">Next.js</strong> on the projects that call for it, I deliver solutions that are not only visually stunning but technically superior.
+        intuitive user experiences. By leveraging the power of the <strong class="text-fire-400">MEAN stack</strong> (MongoDB, Express, Angular, and Node.js) and 
+        <strong class="text-fire-400">Next.js</strong> on the projects that call for it, I deliver solutions that are not only visually stunning but technically superior.
       </p>
       
       <p>
-        My approach to <strong class="text-white">full-stack engineering</strong> is <strong class="text-blue-400">Spec-Driven Agentic Development (SDAD)</strong>. 
+        My approach to <strong class="text-white">full-stack engineering</strong> is <strong class="text-fire-400">Spec-Driven Agentic Development (SDAD)</strong>. 
         I write detailed specifications first, with acceptance criteria and the SQRT variables (scope, quality, resources, and time) pinned down, then direct AI coding agents to generate the code. I manage and verify the work: reviewing, testing, and explaining every component before it ships, so the result is production-grade.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-16 not-prose">
         <div>
           <h3 class="text-white font-black uppercase tracking-widest text-sm mb-4">Technical Excellence</h3>
-          <p class="text-slate-400 text-sm leading-loose">
+          <p class="text-zinc-400 text-sm leading-loose">
             From type-safe TypeScript architectures and optimized MongoDB schemas to Java and Python backends, every line of code is engineered for 
-            speed, security, and maintainability. <a routerLink="/about" class="text-blue-500 hover:underline">Learn more about my technical background</a>.
+            speed, security, and maintainability. <a routerLink="/about" class="text-fire-500 hover:underline">Learn more about my technical background</a>.
           </p>
         </div>
         <div>
           <h3 class="text-white font-black uppercase tracking-widest text-sm mb-4">Engineering Focus</h3>
-          <p class="text-slate-400 text-base leading-relaxed font-medium">
+          <p class="text-zinc-400 text-base leading-relaxed font-medium">
             Production-grade work with clear communication and technical rigor.
           </p>
-          <p class="text-slate-400 text-sm leading-loose">
+          <p class="text-zinc-400 text-sm leading-loose">
             I build software that lasts. My solutions focus on maintainability and performance.
             <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore: and you can
-            <a routerLink="/projects" class="text-blue-500 underline decoration-blue-500/30 underline-offset-4">see the results in my project case studies</a>. -->
-            <a routerLink="/contact" class="text-blue-500 hover:underline ml-1">Connect with me today</a>.
+            <a routerLink="/projects" class="text-fire-500 underline decoration-fire-500/30 underline-offset-4">see the results in my project case studies</a>. -->
+            <a routerLink="/contact" class="text-fire-500 hover:underline ml-1">Connect with me today</a>.
           </p>
         </div>
       </div>
@@ -323,26 +330,26 @@
 
   <!-- Decorative background elements -->
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full -z-10 pointer-events-none">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/5 rounded-full blur-[120px]"></div>
-    <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/5 rounded-full blur-[100px]"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-fire-600/5 rounded-full blur-[120px]"></div>
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-fire-500/5 rounded-full blur-[100px]"></div>
   </div>
 </section>
 
 <!-- ─── Direct Reach Out ──────────────────────────────────────────────── -->
 <section class="section-spacing relative overflow-hidden">
   <div class="max-w-5xl mx-auto px-6 relative z-10">
-    <div scrollReveal class="p-10 sm:p-16 rounded-[2.5rem] sm:rounded-[3.5rem] bg-gradient-to-br from-blue-900/25 via-slate-900/60 to-slate-950 border border-blue-500/20 shadow-2xl backdrop-blur-3xl relative overflow-hidden">
-      <div class="absolute -right-24 -top-24 w-80 h-80 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+    <div scrollReveal class="p-10 sm:p-16 rounded-[2.5rem] sm:rounded-[3.5rem] bg-gradient-to-br from-fire-900/25 via-zinc-900/60 to-obsidian border border-fire-500/20 shadow-2xl backdrop-blur-3xl relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 w-80 h-80 bg-fire-600/10 rounded-full blur-[100px] pointer-events-none"></div>
       
       <div class="grid lg:grid-cols-2 gap-10 items-center">
         <div>
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-600/10 border border-blue-500/30 text-blue-400 text-[10px] font-black uppercase tracking-[0.3em] mb-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-fire-600/10 border border-fire-500/30 text-fire-400 text-[10px] font-black uppercase tracking-[0.3em] mb-6">
             Direct Reach Out
           </div>
           <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tighter mb-4">
             Let's Build Your <span class="gradient-text">Next System</span>
           </h2>
-          <p class="text-slate-400 text-sm sm:text-base font-medium leading-relaxed mb-8">
+          <p class="text-zinc-400 text-sm sm:text-base font-medium leading-relaxed mb-8">
             B.S. in Computer Science, University of Wisconsin-La Crosse (December 2026). Available for full-stack engineering contracts, AI-assisted development, and technical consulting.
           </p>
           <div class="flex flex-wrap gap-4">
@@ -352,32 +359,32 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
               </svg>
             </a>
-            <a href="mailto:hello@phoenixwebsites.ai" class="px-8 py-4 rounded-xl border border-white/10 hover:border-blue-500/40 text-white text-[10px] font-black uppercase tracking-widest hover:bg-white/5 transition-all flex items-center justify-center">
+            <a href="mailto:hello@phoenixwebsites.ai" class="px-8 py-4 rounded-xl border border-white/10 hover:border-fire-500/40 text-white text-[10px] font-black uppercase tracking-widest hover:bg-white/5 transition-all flex items-center justify-center">
               hello@phoenixwebsites.ai
             </a>
           </div>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-4">
-          <div class="p-6 rounded-2xl bg-slate-950/70 border border-white/5">
-            <p class="text-[10px] font-black text-blue-500 uppercase tracking-widest mb-1">Status</p>
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-white/5">
+            <p class="text-[10px] font-black text-fire-500 uppercase tracking-widest mb-1">Status</p>
             <p class="text-white font-bold text-sm">B.S. in Computer Science</p>
-            <p class="text-slate-400 text-xs mt-1">UW-La Crosse · Dec 2026</p>
+            <p class="text-zinc-400 text-xs mt-1">UW-La Crosse · Dec 2026</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950/70 border border-white/5">
-            <p class="text-[10px] font-black text-blue-500 uppercase tracking-widest mb-1">Availability</p>
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-white/5">
+            <p class="text-[10px] font-black text-fire-500 uppercase tracking-widest mb-1">Availability</p>
             <p class="text-white font-bold text-sm">Open to Projects</p>
-            <p class="text-slate-400 text-xs mt-1">Direct developer access</p>
+            <p class="text-zinc-400 text-xs mt-1">Direct developer access</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950/70 border border-white/5">
-            <p class="text-[10px] font-black text-blue-500 uppercase tracking-widest mb-1">Core Stack</p>
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-white/5">
+            <p class="text-[10px] font-black text-fire-500 uppercase tracking-widest mb-1">Core Stack</p>
             <p class="text-white font-bold text-sm">Full-Stack & AI</p>
-            <p class="text-slate-400 text-xs mt-1">JS · TS · Java · Python · C · SQL · Mongo · PowerShell</p>
+            <p class="text-zinc-400 text-xs mt-1">JS · TS · Java · Python · C · SQL · Mongo · PowerShell</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950/70 border border-white/5">
-            <p class="text-[10px] font-black text-blue-500 uppercase tracking-widest mb-1">Location</p>
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-white/5">
+            <p class="text-[10px] font-black text-fire-500 uppercase tracking-widest mb-1">Location</p>
             <p class="text-white font-bold text-sm">La Crosse, WI</p>
-            <p class="text-slate-400 text-xs mt-1">Remote & Hybrid</p>
+            <p class="text-zinc-400 text-xs mt-1">Remote & Hybrid</p>
           </div>
         </div>
       </div>

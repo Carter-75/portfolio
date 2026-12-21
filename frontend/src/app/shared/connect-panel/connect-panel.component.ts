@@ -69,7 +69,7 @@ interface ConnectLink {
       transition: border-color 0.3s;
     }
     .cbar.expanded {
-      border-color: rgba(79, 131, 184, 0.55);
+      border-color: rgba(255, 77, 0, 0.55);
       gap: 0.35rem;
     }
     .cbar-pill {
@@ -90,7 +90,7 @@ interface ConnectLink {
       letter-spacing: 0.35em;
       transition: color 0.25s;
     }
-    .cbar-pill:hover { color: #7fb0dd; }
+    .cbar-pill:hover { color: #FFA375; }
     /* The word Connect carries 0.35em tracking, which also adds
        space after the final letter and pushes the visible word off
        center inside the pill; the negative margin cancels that
@@ -157,9 +157,9 @@ interface ConnectLink {
       text-align: center;
     }
     .cbar-icon:hover {
-      border-color: rgba(79, 131, 184, 0.7);
-      color: #7fb0dd;
-      box-shadow: 0 0 18px rgba(79, 131, 184, 0.3);
+      border-color: rgba(255, 77, 0, 0.7);
+      color: #FFA375;
+      box-shadow: 0 0 18px rgba(255, 77, 0, 0.3);
     }
     .cbar-arrow {
       display: flex;
@@ -170,7 +170,7 @@ interface ConnectLink {
       flex: none;
       border: none;
       background: none;
-      color: #7fb0dd;
+      color: #FFA375;
       font-size: 0.8rem;
       cursor: pointer;
       opacity: 0;

@@ -13,13 +13,13 @@ import { SeoService } from '../services/seo.service';
     .resume-sheet h1, .resume-sheet h2, .resume-sheet h3 {
       font-family: Arial, Helvetica, sans-serif; text-transform: none; letter-spacing: normal;
     }
-    .resume-sheet h1 { font-size: 1.9rem; font-weight: 700; color: #0f2a52; text-align: center; margin: 0; }
+    .resume-sheet h1 { font-size: 1.9rem; font-weight: 700; color: #9A3412; text-align: center; margin: 0; }
     .resume-sheet .r-title { text-align: center; font-weight: 700; font-size: 1.02rem; margin-top: 0.25rem; }
     .resume-sheet .r-contact { text-align: center; font-size: 0.85rem; color: #333; margin-top: 0.2rem; }
-    .resume-sheet .r-contact a { color: #0f2a52; text-decoration: underline; }
+    .resume-sheet .r-contact a { color: #9A3412; text-decoration: underline; }
     .resume-sheet h2 {
-      font-size: 1.02rem; font-weight: 700; color: #0f2a52; text-transform: uppercase;
-      border-bottom: 1px solid #9db2d1; padding-bottom: 0.15rem; margin: 1.1rem 0 0.45rem;
+      font-size: 1.02rem; font-weight: 700; color: #9A3412; text-transform: uppercase;
+      border-bottom: 1px solid #EA580C; padding-bottom: 0.15rem; margin: 1.1rem 0 0.45rem;
     }
     .resume-sheet h3 { font-size: 0.95rem; font-weight: 700; margin: 0.7rem 0 0.1rem; }
     .resume-sheet .r-meta { font-size: 0.85rem; color: #333; margin: 0 0 0.25rem; }
