@@ -60,18 +60,18 @@ const routeFade = trigger('routeFade', [
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 lg:gap-32 leading-loose">
           <div class="flex flex-col gap-4">
-            <span class="text-white font-black uppercase tracking-[0.3em] fluid-tiny mb-2">Navigation</span>
+            <span class="text-white font-black uppercase tracking-label fluid-tiny mb-2">Navigation</span>
             <nav class="flex flex-col gap-2" aria-label="Footer navigation">
-              <a routerLink="/home"     class="nav-link w-fit px-4 text-[11px]">Home</a>
-              <a routerLink="/about"    class="nav-link w-fit px-4 text-[11px]">About</a>
+              <a routerLink="/home"     class="nav-link w-fit px-4 text-label-sm">Home</a>
+              <a routerLink="/about"    class="nav-link w-fit px-4 text-label-sm">About</a>
               <!-- Projects link hidden Dec 16, 2026 (Projects page hidden at Carter's direction); uncomment to restore.
-              <a routerLink="/projects" class="nav-link w-fit px-4 text-[11px]">Projects</a> -->
-              <a routerLink="/resume"   class="nav-link w-fit px-4 text-[11px]">Resume</a>
-              <a routerLink="/contact"  class="nav-link w-fit px-4 text-[11px]">Contact</a>
+              <a routerLink="/projects" class="nav-link w-fit px-4 text-label-sm">Projects</a> -->
+              <a routerLink="/resume"   class="nav-link w-fit px-4 text-label-sm">Resume</a>
+              <a routerLink="/contact"  class="nav-link w-fit px-4 text-label-sm">Contact</a>
             </nav>
           </div>
           <div class="flex flex-col items-center md:items-end gap-2 shrink-0">
-            <p class="fluid-tiny font-black text-zinc-700 uppercase tracking-[0.4em]">© 2026 Carter Moyer</p>
+            <p class="fluid-tiny font-black text-zinc-700 uppercase tracking-label-lg">© 2026 Carter Moyer</p>
           </div>
         </div>
       </div>
