@@ -28,7 +28,7 @@
               </svg>
             </div>
             <div>
-              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-[0.35em] mb-1">Email</p>
+              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-label-md mb-1">Email</p>
               <p class="text-base font-bold text-zinc-300 group-hover:text-fire-400 transition-colors">{{ contactInfo.email }}</p>
             </div>
           </a>
@@ -40,7 +40,7 @@
               </svg>
             </div>
             <div>
-              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-[0.35em] mb-1">Phone</p>
+              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-label-md mb-1">Phone</p>
               <p class="text-base font-bold text-zinc-300">{{ contactInfo.phone }}</p>
             </div>
           </div>
@@ -53,7 +53,7 @@
               </svg>
             </div>
             <div>
-              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-[0.35em] mb-1">Location</p>
+              <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-label-md mb-1">Location</p>
               <p class="text-base font-bold text-zinc-300">{{ contactInfo.location }}</p>
             </div>
           </div>
@@ -76,13 +76,13 @@
 
         <!-- Availability card -->
         <div scrollReveal [srDelay]="0.15"
-             class="p-8 rounded-[2rem] bg-zinc-900/40 border border-white/5 group hover:border-fire-500/20 transition-all duration-500">
+             class="p-8 rounded-4xl bg-zinc-900/40 border border-white/5 group hover:border-fire-500/20 transition-all duration-500">
           <div class="flex items-center gap-2 mb-4">
             <span class="relative flex h-2.5 w-2.5">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
             </span>
-            <p class="text-white font-black uppercase tracking-[0.3em] text-xs">Currently Available</p>
+            <p class="text-white font-black uppercase tracking-label text-xs">Currently Available</p>
           </div>
           <p class="text-zinc-400 text-sm leading-relaxed font-medium">
             Accepting freelance builds, architectural consulting, and full-time engineering roles. Standard response time: &lt;24 hours.
@@ -103,7 +103,7 @@
             </p>
           </div>
           <button (click)="resetForm()"
-                  class="px-8 py-3 rounded-xl border border-white/10 hover:border-fire-500/40 text-white font-bold text-sm uppercase tracking-widest transition-all duration-300 hover:bg-white/5 min-h-[44px]">
+                  class="px-8 py-3 rounded-xl border border-white/10 hover:border-fire-500/40 text-white font-bold text-sm uppercase tracking-widest transition-all duration-300 hover:bg-white/5 min-h-11">
             Send Another
           </button>
         </div>
@@ -115,7 +115,7 @@
             <form (ngSubmit)="onSubmit()" novalidate class="space-y-6">
 
               <div class="space-y-2">
-                <label for="name" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-[0.35em]">
+                <label for="name" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-label-md">
                   Your Name <span class="text-fire-500" aria-hidden="true">*</span>
                 </label>
                 <input id="name" type="text" name="name" [(ngModel)]="formData.name" [attr.aria-invalid]="invalidFields().includes('name') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
@@ -127,7 +127,7 @@
               </div>
 
               <div class="space-y-2">
-                <label for="email" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-[0.35em]">
+                <label for="email" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-label-md">
                   Your Email <span class="text-fire-500" aria-hidden="true">*</span>
                 </label>
                 <input id="email" type="email" name="email" [(ngModel)]="formData.email" [attr.aria-invalid]="invalidFields().includes('email') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
@@ -139,7 +139,7 @@
               </div>
 
               <div class="space-y-2">
-                <label for="subject" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-[0.35em]">
+                <label for="subject" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-label-md">
                   Subject <span class="text-fire-500" aria-hidden="true">*</span>
                 </label>
                 <input id="subject" type="text" name="subject" [(ngModel)]="formData.subject" [attr.aria-invalid]="invalidFields().includes('subject') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
@@ -150,7 +150,7 @@
               </div>
 
               <div class="space-y-2">
-                <label for="message" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-[0.35em]">
+                <label for="message" class="block text-zinc-400 fluid-tiny font-black uppercase tracking-label-md">
                   Message <span class="text-fire-500" aria-hidden="true">*</span>
                 </label>
                 <textarea id="message" name="message" [(ngModel)]="formData.message" [attr.aria-invalid]="invalidFields().includes('message') || null" [attr.aria-describedby]="validationErrors().length ? 'form-errors' : null"
