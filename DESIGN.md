@@ -107,6 +107,31 @@ New interactive elements: 48px minimum height and width (Material 3),
 written as `min-h-12` / `min-w-12`. Existing 44px targets (`min-h-11`) shipped
 before this spec and stay; do not shrink anything below 44px.
 
+## Connect bar mirror (checked Dec 22, 2026)
+
+The Connect components are shared with the Phoenix business repo, and
+Carter's gardening rule (AGENTS.md in both repos) requires a Connect change
+in one repo to mirror into the other in the same pass.
+
+On Dec 22, 2026 the business repo's Fluent 2 branch snapped its navbar
+Connect pill right padding from 22px to 24px (pr-6) and its mobile menu
+Connect button right padding from 26px to 24px (pr-6). Checked here the
+same day, at 360px and desktop widths:
+
+- This repo's desktop navbar Connect button already uses px-6, so its
+  right padding is already 24px. It matches the business end state.
+- This repo's mobile menu Connect button is a different construction: a
+  symmetric full width button at px-12 (48px each side). It has no
+  asymmetric right padding to snap, and the business value does not
+  transfer. Do not force pr-6 onto it.
+- The footer Connect pill (.cbar-pill) is the shared component; its
+  padding, 0.55rem calc(0.9rem + 13px) 0.55rem 0.9rem, is identical in
+  both repos and was not changed by the business branch.
+
+Result: the mirror is verified complete with no code change in this repo.
+If the business Connect buttons change again, re-check these three spots
+before assuming a change is needed here.
+
 ## Deliberate exceptions (not spacing, do not normalize)
 
 These arbitrary values are functional or decorative geometry, not layout
