@@ -15,6 +15,32 @@ module.exports = {
         },
         obsidian: '#020205'
       },
+      // Design tokens (Dec 22, 2026): Material Design 3 adaptive layout
+      // spec, distilled in DESIGN.md at the repo root. Spacing stays on
+      // Tailwind's 4px base scale; only the missing steps and the named
+      // scales below are added. Brand colors above do not change.
+      spacing: {
+        21: '5.25rem'
+      },
+      fontSize: {
+        tiny: 'var(--fs-tiny)',
+        'label-sm': 'var(--fs-label-sm)'
+      },
+      borderRadius: {
+        '4xl': '2rem',
+        '5xl': '2.5rem',
+        '6xl': '3rem',
+        '7xl': '3.5rem',
+        '8xl': '4rem',
+        'card-inner': '2.8rem'
+      },
+      letterSpacing: {
+        'label-sm': '0.2em',
+        label: '0.3em',
+        'label-md': '0.35em',
+        'label-lg': '0.4em',
+        'label-xl': '0.5em'
+      },
       keyframes: {
         float: {
           '0%, 100%': { transform: 'translateY(0)' },

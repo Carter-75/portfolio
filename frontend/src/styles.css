@@ -27,7 +27,38 @@ html {
     --fs-h3: clamp(1.25rem, 3vw, 2.25rem);
     --fs-p: clamp(1rem, 1.2vw, 1.25rem);
     --fs-label: clamp(0.7rem, 0.4vw + 0.5rem, 0.9rem);
+    --fs-label-sm: 11px;
     --fs-tiny: 10px;
+
+    /* Spacing scale (Dec 22, 2026): Material Design 3, 4dp base.
+       Full token table lives in DESIGN.md at the repo root. */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-21: 84px;
+    --space-24: 96px;
+    --space-32: 128px;
+    --space-48: 192px;
+
+    /* Grid spec per window size class (Material Design 3 adaptive layout):
+       compact 4 columns, medium 8, expanded and large 12. */
+    --grid-margin-compact: 16px;
+    --grid-gutter-compact: 16px;
+    --grid-margin-medium: 24px;
+    --grid-gutter-medium: 24px;
+    --grid-margin-expanded: 32px;
+    --grid-gutter-expanded: 24px;
+
+    /* Minimum touch target for new interactive elements (Material 3).
+       Existing 44px targets predate this spec and stay. */
+    --touch-target-min: 48px;
   }
 
   body {
