@@ -12,7 +12,7 @@
 
 <!-- Chat Window -->
 <div *ngIf="isOpen" 
-     class="fixed bottom-20 right-4 sm:bottom-28 sm:right-8 w-[calc(100vw-2rem)] sm:w-[420px] h-[min(600px,calc(100dvh-6rem))] bg-obsidian border border-fire-900/40 rounded-[2rem] sm:rounded-[2.5rem] flex flex-col shadow-[0_50px_100px_-20px_rgba(2,2,5,0.7)] z-[95] overflow-hidden will-change-transform animate-scaleIn
+     class="fixed bottom-20 right-4 sm:bottom-28 sm:right-8 w-[calc(100vw-2rem)] sm:w-[420px] h-[min(600px,calc(100dvh-6rem))] bg-obsidian border border-fire-900/40 rounded-4xl sm:rounded-5xl flex flex-col shadow-[0_50px_100px_-20px_rgba(2,2,5,0.7)] z-[95] overflow-hidden will-change-transform animate-scaleIn
             max-sm:bottom-0 max-sm:right-0 max-sm:left-0 max-sm:w-full max-sm:h-full max-sm:rounded-none max-sm:border-t max-sm:border-fire-500/20">
   <!-- Header -->
   <div class="p-6 border-b border-white/5 flex items-center justify-between bg-fire-950/20">
@@ -22,7 +22,7 @@
              [ngClass]="chat.isReady() ? 'bg-fire-400' : 'bg-zinc-700'"></div>
       </div>
       <div class="flex flex-col">
-        <span class="text-xs font-black text-white uppercase tracking-[0.2em]">AI Assistant</span>
+        <span class="text-xs font-black text-white uppercase tracking-label-sm">AI Assistant</span>
         <span class="fluid-tiny text-zinc-400 font-bold uppercase tracking-widest">Powered by GPT-4o</span>
       </div>
     </div>
@@ -50,7 +50,7 @@
 
     <!-- Connecting State -->
     <div *ngIf="!chat.isReady()" class="flex flex-col items-center justify-center py-12 text-center space-y-6">
-      <div class="text-fire-500 font-black fluid-tiny uppercase tracking-[0.5em] animate-pulse">
+      <div class="text-fire-500 font-black fluid-tiny uppercase tracking-label-xl animate-pulse">
         Connecting to AI...
       </div>
     </div>
@@ -84,7 +84,7 @@
     </form>
     <div class="flex items-center justify-center gap-2 mt-4">
       <span class="w-1 h-1 rounded-full bg-zinc-800"></span>
-      <p class="fluid-tiny text-zinc-400 font-black uppercase tracking-[0.3em]">GPT-4o | Server-Side Intelligence</p>
+      <p class="fluid-tiny text-zinc-400 font-black uppercase tracking-label">GPT-4o | Server-Side Intelligence</p>
       <span class="w-1 h-1 rounded-full bg-zinc-800"></span>
     </div>
   </div>
