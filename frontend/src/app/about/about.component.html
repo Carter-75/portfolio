@@ -9,8 +9,8 @@
         {{ bio }}
       </p>
       <div class="flex flex-wrap gap-4 sm:gap-6 justify-center lg:justify-start">
-        <div *ngFor="let edu of education; let i = index" scrollReveal [srDelay]="getStagger(i)" class="px-6 py-4 sm:px-8 sm:py-5 rounded-[1.5rem] sm:rounded-[2rem] bg-fire-600/5 border border-fire-600/10 backdrop-blur-3xl transition-all hover:bg-fire-600/10 duration-500">
-          <span class="fluid-tiny font-black text-fire-500 uppercase tracking-[0.4em] block mb-2">Education</span>
+        <div *ngFor="let edu of education; let i = index" scrollReveal [srDelay]="getStagger(i)" class="px-6 py-4 sm:px-8 sm:py-5 rounded-3xl sm:rounded-4xl bg-fire-600/5 border border-fire-600/10 backdrop-blur-3xl transition-all hover:bg-fire-600/10 duration-500">
+          <span class="fluid-tiny font-black text-fire-500 uppercase tracking-label-lg block mb-2">Education</span>
           <span class="text-white font-black text-lg sm:text-xl tracking-tighter block leading-tight">{{ edu.degree }}</span>
           <span class="text-zinc-400 text-xs sm:text-sm font-bold block mt-1">{{ edu.school }}</span>
           <span class="text-fire-500/80 text-xs font-semibold uppercase tracking-wider block mt-1">{{ edu.period }}</span>
@@ -20,10 +20,10 @@
 
     <!-- Stylized Profile Image -->
     <div class="relative group mx-auto lg:ml-auto lg:mr-0 mt-8 lg:mt-0">
-      <div class="absolute -inset-4 bg-gradient-to-br from-fire-600 to-fire-900 rounded-[3rem] sm:rounded-[4rem] blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-700"></div>
-      <div class="relative p-2 sm:p-3 rounded-[3rem] sm:rounded-[4rem] bg-zinc-900/50 border border-white/10 backdrop-blur-3xl shadow-2xl transition-all duration-1000 group-hover:rotate-1 group-hover:scale-[1.02] overflow-hidden">
-        <div class="overflow-hidden rounded-[2.8rem] sm:rounded-[3.5rem]">
-          <img src="/assets/images/profile.jpg" alt="Carter Moyer" width="500" height="625" class="w-full max-w-[500px] h-auto rounded-[2.8rem] sm:rounded-[3.5rem] object-cover filter brightness-90 contrast-110 group-hover:brightness-100 transition-transform duration-500 ease-out hover:scale-[1.15] group-hover:scale-[1.15]" style="object-position: center 46%;">
+      <div class="absolute -inset-4 bg-gradient-to-br from-fire-600 to-fire-900 rounded-6xl sm:rounded-8xl blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-700"></div>
+      <div class="relative p-2 sm:p-3 rounded-6xl sm:rounded-8xl bg-zinc-900/50 border border-white/10 backdrop-blur-3xl shadow-2xl transition-all duration-1000 group-hover:rotate-1 group-hover:scale-[1.02] overflow-hidden">
+        <div class="overflow-hidden rounded-card-inner sm:rounded-7xl">
+          <img src="/assets/images/profile.jpg" alt="Carter Moyer" width="500" height="625" class="w-full max-w-[500px] h-auto rounded-card-inner sm:rounded-7xl object-cover filter brightness-90 contrast-110 group-hover:brightness-100 transition-transform duration-500 ease-out hover:scale-[1.15] group-hover:scale-[1.15]" style="object-position: center 46%;">
         </div>
       </div>
     </div>
@@ -58,8 +58,8 @@
       <div class="space-y-10 sm:space-y-16">
         <h2 class="fluid-h2 font-black text-white tracking-tighter">Development Process</h2>
         <div class="grid sm:grid-cols-2 gap-6 sm:gap-10">
-          <div *ngFor="let step of strategies; let i = index" scrollReveal [srDelay]="getStagger(i)" class="p-8 sm:p-12 rounded-[2rem] sm:rounded-[2.5rem] bg-zinc-900/40 border border-white/5 hover:border-fire-600/30 transition-all duration-700 group">
-            <h3 class="text-fire-500 font-black mb-4 sm:mb-6 fluid-label uppercase tracking-[0.4em] group-hover:text-fire-400 transition-colors">{{ step.title }}</h3>
+          <div *ngFor="let step of strategies; let i = index" scrollReveal [srDelay]="getStagger(i)" class="p-8 sm:p-12 rounded-4xl sm:rounded-5xl bg-zinc-900/40 border border-white/5 hover:border-fire-600/30 transition-all duration-700 group">
+            <h3 class="text-fire-500 font-black mb-4 sm:mb-6 fluid-label uppercase tracking-label-lg group-hover:text-fire-400 transition-colors">{{ step.title }}</h3>
             <p class="text-zinc-400 text-sm sm:text-base leading-relaxed font-medium">{{ step.desc }}</p>
           </div>
         </div>
@@ -76,7 +76,7 @@
             <div class="space-y-4 sm:space-y-6">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <h3 class="text-2xl sm:text-3xl font-black text-white tracking-tighter group-hover:text-fire-400 transition-colors">{{ exp.role }}</h3>
-                <span class="fluid-tiny font-black text-fire-500 uppercase tracking-[0.3em] bg-fire-600/5 px-4 py-2 rounded-xl border border-fire-600/10">{{ exp.period }}</span>
+                <span class="fluid-tiny font-black text-fire-500 uppercase tracking-label bg-fire-600/5 px-4 py-2 rounded-xl border border-fire-600/10">{{ exp.period }}</span>
               </div>
               <p class="text-zinc-400 font-bold text-sm sm:text-lg uppercase tracking-widest">{{ exp.company }}</p>
               <ul class="space-y-3 sm:space-y-4">
@@ -92,7 +92,7 @@
 
       <div class="space-y-10 sm:space-y-16">
         <h2 class="fluid-h2 font-black text-white tracking-tighter">How I Work: Spec-Driven Agentic Development</h2>
-        <div class="p-8 sm:p-12 rounded-[2rem] sm:rounded-[2.5rem] bg-fire-900/10 border border-fire-800/20 relative group hover:bg-fire-900/20 transition-all duration-500">
+        <div class="p-8 sm:p-12 rounded-4xl sm:rounded-5xl bg-fire-900/10 border border-fire-800/20 relative group hover:bg-fire-900/20 transition-all duration-500">
           <p class="text-zinc-300 text-base sm:text-lg not-italic leading-relaxed font-medium">
             "I work in Spec-Driven Agentic Development (SDAD), the method behind everything I ship. I write the spec first: the features, the acceptance criteria, and the SQRT balance of scope, quality, resources, and time. Then I direct AI coding agents to build against that spec while I manage the work. Nothing ships on an agent's say-so: I review, verify, and test the output, and I can explain how every part of it works."
           </p>
@@ -103,19 +103,19 @@
     <!-- Right Column: Skills & Certs -->
     @defer (on viewport) {
     <div class="space-y-12 sm:space-y-24">
-      <div class="p-8 sm:p-12 rounded-[2.5rem] sm:rounded-[3rem] bg-zinc-900/60 border border-white/5 space-y-12 sm:space-y-16 shadow-2xl backdrop-blur-2xl">
+      <div class="p-8 sm:p-12 rounded-5xl sm:rounded-6xl bg-zinc-900/60 border border-white/5 space-y-12 sm:space-y-16 shadow-2xl backdrop-blur-2xl">
         <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tighter">Technical Mastery</h2>
         <div *ngFor="let s of strengths" class="space-y-6 sm:space-y-8">
-          <h3 class="fluid-label font-black text-zinc-400 uppercase tracking-[0.5em]">{{ s.category }}</h3>
+          <h3 class="fluid-label font-black text-zinc-400 uppercase tracking-label-xl">{{ s.category }}</h3>
           <div class="flex flex-wrap gap-3 sm:gap-4">
-            <span *ngFor="let skill of s.skills" class="px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-obsidian text-zinc-400 text-[10px] sm:text-xs font-black border border-white/10 hover:border-fire-600/50 hover:text-white hover:bg-fire-950 transition-all duration-500">
+            <span *ngFor="let skill of s.skills" class="px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-obsidian text-zinc-400 text-tiny sm:text-xs font-black border border-white/10 hover:border-fire-600/50 hover:text-white hover:bg-fire-950 transition-all duration-500">
               {{ skill }}
             </span>
           </div>
         </div>
       </div>
 
-      <div class="p-8 sm:p-12 rounded-[2.5rem] sm:rounded-[3rem] bg-fire-700/5 border border-fire-500/10 space-y-10 sm:space-y-12">
+      <div class="p-8 sm:p-12 rounded-5xl sm:rounded-6xl bg-fire-700/5 border border-fire-500/10 space-y-10 sm:space-y-12">
         <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tighter">Credentials</h2>
         <div class="space-y-8 sm:space-y-10">
           <div *ngFor="let cert of certifications" class="group">
@@ -123,14 +123,14 @@
               <span class="text-4xl sm:text-5xl group-hover:scale-125 transition-transform duration-700 shrink-0">{{ cert.icon }}</span>
               <div class="flex flex-col gap-1">
                 <h3 class="text-base sm:text-lg font-black text-white group-hover:text-fire-400 transition-colors tracking-tight">{{ cert.title }}</h3>
-                <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-[0.4em]">{{ cert.issuer }}</p>
+                <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-label-lg">{{ cert.issuer }}</p>
               </div>
             </a>
             <div *ngIf="!cert.url" class="flex items-center gap-6 sm:gap-8">
               <span class="text-4xl sm:text-5xl shrink-0">{{ cert.icon }}</span>
               <div class="flex flex-col gap-1">
                 <h3 class="text-base sm:text-lg font-black text-white tracking-tight">{{ cert.title }}</h3>
-                <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-[0.4em]">{{ cert.issuer }}</p>
+                <p class="fluid-tiny font-black text-zinc-400 uppercase tracking-label-lg">{{ cert.issuer }}</p>
               </div>
             </div>
           </div>
@@ -138,18 +138,18 @@
       </div>
     </div>
     } @placeholder {
-      <div class="h-64 rounded-[3rem] bg-zinc-900/20 animate-pulse" aria-hidden="true"></div>
+      <div class="h-64 rounded-6xl bg-zinc-900/20 animate-pulse" aria-hidden="true"></div>
     }
   </div>
 
   <!-- Portfolios & Resume Call to Action -->
-  <div scrollReveal [srDelay]="0.1" class="p-12 sm:p-24 rounded-[2.5rem] sm:rounded-[4rem] bg-gradient-to-br from-fire-900/20 via-fire-950/5 to-transparent border border-fire-900/30 text-center relative overflow-hidden backdrop-blur-3xl">
+  <div scrollReveal [srDelay]="0.1" class="p-12 sm:p-24 rounded-5xl sm:rounded-8xl bg-gradient-to-br from-fire-900/20 via-fire-950/5 to-transparent border border-fire-900/30 text-center relative overflow-hidden backdrop-blur-3xl">
     <div class="absolute -bottom-40 -right-40 w-[500px] h-[500px] bg-fire-600/10 blur-[150px] rounded-full"></div>
     <h2 class="fluid-h1 font-black text-white mb-8 sm:mb-10 tracking-tighter">Resume & Portfolio</h2>
     <p class="text-zinc-400 text-lg sm:text-2xl font-medium mb-12 sm:mb-16 max-w-3xl mx-auto leading-relaxed tracking-tight">Access my research archive and technical resume.</p>
     <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 sm:gap-8 relative z-10">
-      <a href="https://smallpdf.com/file#s=2d6f0249-75f9-4dd1-80bb-8076bccb2ae0" target="_blank" class="w-full sm:w-auto px-10 py-5 sm:px-12 sm:py-6 rounded-2xl bg-white/5 text-zinc-200 font-black uppercase tracking-[0.2em] text-[10px] sm:text-xs hover:bg-white/10 transition-all border border-white/10 backdrop-blur-3xl flex items-center justify-center min-h-[44px]">Research Archive</a>
-      <a routerLink="/resume" class="primary-btn w-full sm:w-auto shrink-0 flex items-center justify-center min-h-[44px]">View Resume</a>
+      <a href="https://smallpdf.com/file#s=2d6f0249-75f9-4dd1-80bb-8076bccb2ae0" target="_blank" class="w-full sm:w-auto px-10 py-5 sm:px-12 sm:py-6 rounded-2xl bg-white/5 text-zinc-200 font-black uppercase tracking-label-sm text-tiny sm:text-xs hover:bg-white/10 transition-all border border-white/10 backdrop-blur-3xl flex items-center justify-center min-h-11">Research Archive</a>
+      <a routerLink="/resume" class="primary-btn w-full sm:w-auto shrink-0 flex items-center justify-center min-h-11">View Resume</a>
     </div>
   </div>
 </section>
