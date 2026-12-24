@@ -52,6 +52,14 @@ interface ConnectLink {
     </div>
   `,
   styles: [`
+    /* Mirror of the phoenixwebsites.ai fix (Dec 23, 2026): the host
+       must never shrink inside a flex row, or the collapsed pill (a
+       fixed natural width, flex: none inside the bar) spills outside
+       the outlined bar. */
+    :host {
+      display: block;
+      flex: none;
+    }
     .cbar {
       display: inline-flex;
       align-items: center;
