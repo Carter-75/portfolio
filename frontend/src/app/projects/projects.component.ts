@@ -204,8 +204,8 @@ export class ProjectsComponent implements OnInit {
       }
     },
     {
-      title: "Enterprise Outreach Infrastructure",
-      description: "Built for my own business: the campaign management and inbox system behind Phoenix Websites AI outreach, with AES-256 encrypted credential storage and automated mailbox sync.",
+      title: "Phoenix Mail: Outreach Infrastructure",
+      description: "Built for my own business: Phoenix Mail, the campaign management and inbox system behind Phoenix Websites AI outreach, with AES-256 encrypted credential storage and automated mailbox sync.",
       tech: ["Next.js 15", "Node.js", "MongoDB", "Vercel Functions", "AES-256 Encryption"],
       link: "https://cold-emailing-website.vercel.app/",
       requirements: [
