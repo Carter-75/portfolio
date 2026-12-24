@@ -107,6 +107,18 @@ html {
     @apply backdrop-blur-3xl border border-white/[0.05] bg-white/[0.02];
   }
 
+  /* Family token shared with phoenixwebsites.ai (Dec 23, 2026): the
+     same glass panel recipe the business site's footer and panels
+     use, so the two sites read as one family. */
+  .glass-panel {
+    background: rgb(5 5 8 / 0.72);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgb(255 255 255 / 0.1);
+    border-radius: 1.75rem;
+    box-shadow: 0 24px 55px rgb(0 0 0 / 0.55);
+  }
+
   .premium-card {
     @apply glass-effect rounded-5xl p-6 sm:p-12 lg:p-16 relative overflow-hidden transition-all duration-700;
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
