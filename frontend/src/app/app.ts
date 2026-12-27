@@ -81,7 +81,7 @@ const routeFade = trigger('routeFade', [
               <nav class="flex flex-col gap-2" aria-label="Phoenix Websites AI links">
                 <a href="https://phoenixwebsites.ai" target="_blank" rel="noopener noreferrer" class="nav-link w-fit px-4 text-label-sm">Business Home</a>
                 <a href="https://phoenixwebsites.ai/services" target="_blank" rel="noopener noreferrer" class="nav-link w-fit px-4 text-label-sm">Services</a>
-                <a href="https://audit.phoenixwebsites.ai" target="_blank" rel="noopener noreferrer" class="nav-link w-fit px-4 text-label-sm">Free Website Audit</a>
+                <a href="https://phoenixwebsites.ai/audit" target="_blank" rel="noopener noreferrer" class="nav-link w-fit px-4 text-label-sm">Free Website Audit</a>
                 <a href="https://phoenixwebsites.ai/phoenix-fall" target="_blank" rel="noopener noreferrer" class="nav-link w-fit px-4 text-label-sm">Phoenix Fall</a>
               </nav>
             </div>
