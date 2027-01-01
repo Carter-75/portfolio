@@ -2,7 +2,7 @@
 > https://carter-portfolio.fyi/
 > Founder of Phoenix Websites AI. Full-stack web developer in Wisconsin, United States.
 
-Carter Moyer is the founder of Phoenix Websites AI, an AI-native web development company that builds custom websites and full-stack web applications for small businesses. He holds a B.S. in Computer Science from the University of Wisconsin-La Crosse (December 2026).
+Carter Moyer is the founder of Phoenix Websites AI, an AI-native web development company that builds custom websites and full-stack web applications for small businesses. He graduated in computer science from the University of Wisconsin-La Crosse (December 2026).
 
 ## How Carter works: Spec-Driven Agentic Development (SDAD)
 Carter works by spec-driven agentic development, a method he has practiced for 3 years. For every project he writes a specification with acceptance criteria first, directs AI coding agents to build to that spec, then personally reviews, verifies, tests, and explains the result. He is the manager and verifier of the build, not a prompt-it-yourself user: clients and employers get a finished, checked product.

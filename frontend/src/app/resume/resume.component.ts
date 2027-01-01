@@ -39,7 +39,7 @@ export class ResumeComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'Resume - Carter Moyer, Full-Stack Software Engineer',
-      'Resume of Carter Moyer: Full-Stack Software Engineer and B.S. Computer Science graduate, University of Wisconsin-La Crosse, December 2026. Founder of Phoenix Websites AI. JavaScript, TypeScript, Angular, React, Next.js, Node.js, Express, MongoDB.'
+      'Resume of Carter Moyer: Full-Stack Software Engineer and Computer Science graduate, University of Wisconsin-La Crosse, December 2026. Founder of Phoenix Websites AI. JavaScript, TypeScript, Angular, React, Next.js, Node.js, Express, MongoDB.'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/resume');
   }

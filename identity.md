@@ -1,7 +1,7 @@
 # Professional Identity: Carter Moyer
 
 ## Identity Summary
-Carter Moyer is a Full-Stack Software Engineer and AI Practitioner with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and Spec-Driven Agentic Development (SDAD): he writes detailed specifications, directs AI coding agents to generate the code, and reviews, verifies, and tests everything before it ships.
+Carter Moyer is a Full-Stack Software Engineer and AI Practitioner who graduated in computer science from the University of Wisconsin-La Crosse (December 2026). He specializes in high-performance MEAN stack architectures, full-stack web applications, and Spec-Driven Agentic Development (SDAD): he writes detailed specifications, directs AI coding agents to generate the code, and reviews, verifies, and tests everything before it ships.
 
 ---
 
@@ -64,7 +64,7 @@ His commitment to helping others was shaped by childhood volunteering at the Fon
 ## Education & Certifications
 
 ### Education
-- **Bachelor of Science in Computer Science (B.S.):** University of Wisconsin-La Crosse (Sep 2023 – Dec 2026). Graduated: December 2026.
+- **Graduated in Computer Science:** University of Wisconsin-La Crosse (Sep 2023 – Dec 2026). Graduated: December 2026.
 - **Consistently developing and deploying** independent web applications parallel to academic coursework.
 
 ### Key Certifications

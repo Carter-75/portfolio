@@ -5,11 +5,11 @@ LinkedIn: linkedin.com/in/carter-moyer-66993b24a | GitHub: github.com/Carter-75
 Portfolio: carter-portfolio.fyi | Business: phoenixwebsites.ai
 
 PROFESSIONAL SUMMARY
-Full-Stack Software Engineer and Computer Science graduate (B.S., December 2026) who has already shipped live, deployed applications: client work through his own business plus substantial personal projects, not only coursework. Founder of Phoenix Websites AI, a web development business delivering custom websites, SaaS portals, dashboards, and AI products with authentication, Stripe payments, and automated contracts. AI Trainer at Outlier evaluating and debugging code and LLM outputs. Specialized in the MEAN stack (MongoDB, Express, Angular, Node.js) and modern JavaScript and TypeScript across React and Next.js. Three years of spec-driven agentic development: writes detailed specifications and acceptance criteria, directs AI coding agents (Claude Code, Grok, Cursor) to generate the implementation, then reviews, verifies, tests, and debugs the output before it ships, staying accountable for every line in production.
+Full-Stack Software Engineer and Computer Science graduate (December 2026) who has already shipped live, deployed applications: client work through his own business plus substantial personal projects, not only coursework. Founder of Phoenix Websites AI, a web development business delivering custom websites, SaaS portals, dashboards, and AI products with authentication, Stripe payments, and automated contracts. AI Trainer at Outlier evaluating and debugging code and LLM outputs. Specialized in the MEAN stack (MongoDB, Express, Angular, Node.js) and modern JavaScript and TypeScript across React and Next.js. Three years of spec-driven agentic development: writes detailed specifications and acceptance criteria, directs AI coding agents (Claude Code, Grok, Cursor) to generate the implementation, then reviews, verifies, tests, and debugs the output before it ships, staying accountable for every line in production.
 
 EDUCATION
 University of Wisconsin-La Crosse, La Crosse, WI
-Bachelor of Science in Computer Science, December 2026
+Graduated in Computer Science, December 2026
 Relevant coursework: Software Engineering (MEAN-stack team project), Full-Stack Web Development, Database Systems, Data Structures and Algorithms, Operating Systems, Object-Oriented Design, Compilers, Automata Theory
 
 EXPERIENCE

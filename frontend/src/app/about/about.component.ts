@@ -20,7 +20,7 @@ export class AboutComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'About Carter Moyer, Founder of Phoenix Websites AI',
-      'Computer Science graduate of UW-La Crosse (B.S., December 2026). Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
+      'Computer Science graduate of UW-La Crosse (December 2026). Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/about');
     
@@ -35,7 +35,7 @@ export class AboutComponent implements OnInit {
 
   readonly philosophy = "I believe exceptional software is created at the intersection of technical excellence and human-centered design. My approach combines rigorous engineering practices with deep empathy for user needs, resulting in solutions that are not only functionally robust but genuinely valuable to those who use them.";
 
-  readonly bio = `Full-stack engineer with a Bachelor of Science in Computer Science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with a Microsoft Office Specialist certification (Excel, Word, PowerPoint) and high-accuracy data entry experience.
+  readonly bio = `Full-stack engineer who graduated in computer science from the University of Wisconsin-La Crosse (December 2026). Specialized in building high-performance web systems across JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, and PowerShell, with a Microsoft Office Specialist certification (Excel, Word, PowerPoint) and high-accuracy data entry experience.
 
   I work in Spec-Driven Agentic Development (SDAD), a method I have practiced for 3 years: I write detailed specifications with acceptance criteria, balancing the SQRT variables of scope, quality, resources, and time, then direct AI coding agents to generate the code. My role is manager and verifier: I review, verify, test, and explain everything before it ships, so the software stays production-grade and I can account for every line in it.`;
 
@@ -86,7 +86,7 @@ export class AboutComponent implements OnInit {
   ];
 
   readonly education = [
-    { degree: 'Bachelor of Science in Computer Science', school: 'University of Wisconsin-La Crosse', period: 'Sep 2023 – Dec 2026' }
+    { degree: 'Graduated in Computer Science', school: 'University of Wisconsin-La Crosse', period: 'Sep 2023 – Dec 2026' }
   ];
 
   readonly references = [

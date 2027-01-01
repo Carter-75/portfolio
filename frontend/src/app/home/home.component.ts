@@ -67,7 +67,7 @@ export class HomeComponent implements OnInit {
     { value: '8',   label: 'Live Project Demos',  gradient: false },
     { value: '3',   label: 'Years of AI-Workflow Experience',  gradient: false },
     { value: 'Full-Stack', label: 'Architecture',    gradient: true  },
-    { value: 'Dec 2026', label: 'B.S. Graduate',   gradient: false },
+    { value: 'Dec 2026', label: 'Computer Science Graduate',   gradient: false },
   ];
 
   readonly techStack = ['JavaScript', 'TypeScript', 'Java', 'Python', 'C', 'SQL', 'MongoDB', 'PowerShell', 'Full-Stack Dev'];
@@ -79,7 +79,7 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     this.seo.updateMeta(
       'Carter Moyer, Founder of Phoenix Websites AI',
-      'Carter Moyer: Full-stack engineer & AI developer, B.S. Computer Science, UW-La Crosse, December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
+      'Carter Moyer: Full-stack engineer & AI developer, Graduated in Computer Science, UW-La Crosse, December 2026. Specialized in JavaScript, TypeScript, Java, Python, C, SQL, MongoDB, PowerShell, and spec-driven agentic development (SDAD).'
     );
     this.seo.setCanonicalUrl('https://www.carter-portfolio.fyi/home');
     
